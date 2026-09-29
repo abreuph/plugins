@@ -1,9 +1,9 @@
 {
   "name": "sharingan",
-  "version": "1.2.1",
+  "version": "1.2.2",
   "description": "Cataloga, replica e transplanta funcionalidades de projetos autorizados com validações de segurança.",
   "author": {
-    "name": "Pedro Henrique Abreu da Silva e Carsio Eddyo",
+    "name": "Carsio e Pedro Henrique",
     "url": "https://github.com/abreuph/plugins"
   },
   "homepage": "https://github.com/abreuph/plugins/tree/main/plugins/sharingan",
@@ -15,7 +15,7 @@
     "displayName": "Sharingan",
     "shortDescription": "Catálogo, réplica e transplante de funcionalidades.",
     "longDescription": "Cataloga e transfere funcionalidades entre projetos autorizados, preservando licenças e evitando segredos, histórico e artefatos descartáveis.",
-    "developerName": "Pedro Henrique Abreu da Silva e Carsio Eddyo",
+    "developerName": "Carsio e Pedro Henrique",
     "category": "Developer Tools",
     "capabilities": ["Interactive", "Write"],
     "websiteURL": "https://github.com/abreuph/plugins",

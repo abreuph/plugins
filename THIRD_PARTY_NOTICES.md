@@ -2,11 +2,11 @@
 
 ## Sharingan
 
-O plugin `sharingan` tem autoria conjunta de Pedro Henrique Abreu da Silva e Carsio Eddyo e é
+O plugin `sharingan` tem autoria conjunta de Carsio e Pedro Henrique e é
 distribuído sob a licença MIT declarada nos manifestos de origem.
 
 - Projeto original: https://github.com/carsio/plugins/tree/main/plugins/sharingan
-- Autores: https://github.com/abreuph e https://github.com/carsio
+- Autores: Carsio (https://github.com/carsio) e Pedro Henrique (https://github.com/abreuph)
 
 Esta referência de origem é mantida para preservar a procedência do código. Pedro Henrique Abreu
 da Silva mantém e publica esta variante no marketplace.

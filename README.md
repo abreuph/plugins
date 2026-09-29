@@ -10,7 +10,7 @@ compatíveis com diferentes plataformas.
 | --- | --- | --- |
 | [CodeRune](plugins/coderune) | Revisão de código, investigação, refatoração e fluxos OpenSpec. | `1.0.0` |
 | [Expansão de Domínio](plugins/expansao-de-dominio) | Análise multidomínio de projetos, arquitetura, dados, infraestrutura e segurança. | `1.0.0` |
-| [Sharingan](plugins/sharingan) | Catálogo, réplica e transplante seguro de funcionalidades autorizadas. | `1.2.1` |
+| [Sharingan](plugins/sharingan) | Catálogo, réplica e transplante seguro de funcionalidades autorizadas. | `1.2.2` |
 
 ## Estrutura
 
@@ -76,7 +76,7 @@ Use uma nova conversa depois da instalação para carregar as skills instaladas.
 
 ## Licenças e atribuições
 
-O plugin `sharingan` tem autoria conjunta de Pedro Henrique Abreu da Silva e Carsio Eddyo e é
+O plugin `sharingan` tem autoria conjunta de Carsio e Pedro Henrique e é
 mantido neste marketplace por Pedro Henrique. A origem e a licença declarada permanecem em
 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 

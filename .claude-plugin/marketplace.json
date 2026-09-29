@@ -53,9 +53,9 @@
       "name": "sharingan",
       "source": "./plugins/sharingan",
       "description": "Cataloga, replica e transplanta funcionalidades de projetos autorizados com validações de segurança.",
-      "version": "1.2.1",
+      "version": "1.2.2",
       "author": {
-        "name": "Pedro Henrique Abreu da Silva e Carsio Eddyo",
+        "name": "Carsio e Pedro Henrique",
         "url": "https://github.com/abreuph/plugins"
       },
       "category": "developer-tools",
