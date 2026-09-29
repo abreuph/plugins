@@ -12,7 +12,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 NAME_PATTERN = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
 SEMVER_PATTERN = re.compile(r"^\d+\.\d+\.\d+$")
-FORBIDDEN_NAMES = {".env", ".git", "node_modules", "__pycache__"}
+FORBIDDEN_NAMES = {".env", "node_modules", "__pycache__"}
 
 
 def load_json(path: Path, errors: list[str]) -> dict:
@@ -81,6 +81,8 @@ def main() -> int:
         errors.append(f"Plugin não registrado: plugins/{name}")
 
     for path in ROOT.rglob("*"):
+        if path.name == ".git" and path != ROOT / ".git":
+            errors.append(f"Repositório Git aninhado: {path.relative_to(ROOT)}")
         if path.name in FORBIDDEN_NAMES:
             errors.append(f"Artefato proibido: {path.relative_to(ROOT)}")
         if path.is_file() and path.suffix.lower() in {".pem", ".p12", ".key"}:
