@@ -1,0 +1,21 @@
+{
+  "name": "abreuph",
+  "description": "Marketplace pessoal de plugins e skills para desenvolvimento, análise e manutenção de software.",
+  "plugins": [
+    {
+      "name": "coderune",
+      "source": "./plugins/coderune",
+      "description": "Revisa código, investiga problemas e conduz refatorações e desenvolvimento orientado por OpenSpec."
+    },
+    {
+      "name": "expansao-de-dominio",
+      "source": "./plugins/expansao-de-dominio",
+      "description": "Orquestra análises profundas de projetos, arquitetura, dados, infraestrutura, segurança e entregas técnicas."
+    },
+    {
+      "name": "sharingan",
+      "source": "./plugins/sharingan",
+      "description": "Cataloga, replica e transplanta funcionalidades de projetos autorizados com validações de segurança."
+    }
+  ]
+}

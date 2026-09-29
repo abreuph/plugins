@@ -1,0 +1,14 @@
+{
+  "name": "coderune",
+  "version": "1.0.0",
+  "description": "Revisa código, investiga problemas e conduz refatorações e desenvolvimento orientado por OpenSpec.",
+  "author": {
+    "name": "Pedro Henrique Abreu da Silva",
+    "url": "https://github.com/abreuph"
+  },
+  "homepage": "https://github.com/abreuph/plugins/tree/main/plugins/coderune",
+  "repository": "https://github.com/abreuph/plugins",
+  "keywords": ["code-review", "refactoring", "openspec", "development"],
+  "skills": "./skills/",
+  "agents": "./agents/"
+}

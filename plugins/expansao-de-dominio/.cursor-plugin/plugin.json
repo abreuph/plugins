@@ -1,0 +1,16 @@
+{
+  "name": "expansao-de-dominio",
+  "displayName": "Expansão de Domínio",
+  "version": "1.0.0",
+  "description": "Orquestra análises profundas de projetos, arquitetura, dados, infraestrutura, segurança e entregas técnicas.",
+  "author": {
+    "name": "Pedro Henrique Abreu da Silva"
+  },
+  "homepage": "https://github.com/abreuph/plugins/tree/main/plugins/expansao-de-dominio",
+  "repository": "https://github.com/abreuph/plugins",
+  "keywords": ["analysis", "architecture", "infrastructure", "security", "database"],
+  "category": "developer-tools",
+  "tags": ["analysis", "audit", "architecture"],
+  "skills": "./skills/",
+  "agents": "./agents/"
+}

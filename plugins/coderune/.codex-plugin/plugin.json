@@ -1,0 +1,23 @@
+{
+  "name": "coderune",
+  "version": "1.0.0",
+  "description": "Revisa código, investiga problemas e conduz refatorações e desenvolvimento orientado por OpenSpec.",
+  "author": {
+    "name": "Pedro Henrique Abreu da Silva",
+    "url": "https://github.com/abreuph"
+  },
+  "homepage": "https://github.com/abreuph/plugins/tree/main/plugins/coderune",
+  "repository": "https://github.com/abreuph/plugins",
+  "keywords": ["code-review", "refactoring", "openspec", "development"],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "CodeRune",
+    "shortDescription": "Revisão, refatoração e desenvolvimento com OpenSpec.",
+    "longDescription": "Analisa código e mudanças, investiga problemas e conduz refatorações seguras ou fluxos de desenvolvimento orientados por OpenSpec.",
+    "developerName": "Pedro Henrique Abreu da Silva",
+    "category": "Developer Tools",
+    "capabilities": ["Interactive", "Write"],
+    "websiteURL": "https://github.com/abreuph/plugins",
+    "defaultPrompt": "Revise este projeto e proponha melhorias seguras com evidências."
+  }
+}

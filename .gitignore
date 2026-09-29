@@ -1,0 +1,10 @@
+.DS_Store
+.idea/
+.vscode/
+*.log
+*.tmp
+__pycache__/
+node_modules/
+.env
+.env.*
+!.env.example

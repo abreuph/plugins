@@ -1,0 +1,44 @@
+{
+  "name": "personal",
+  "interface": {
+    "displayName": "Pedro Henrique Plugins"
+  },
+  "plugins": [
+    {
+      "name": "coderune",
+      "source": {
+        "source": "local",
+        "path": "./plugins/coderune"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "expansao-de-dominio",
+      "source": {
+        "source": "local",
+        "path": "./plugins/expansao-de-dominio"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "sharingan",
+      "source": {
+        "source": "local",
+        "path": "./plugins/sharingan"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

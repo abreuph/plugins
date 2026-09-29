@@ -1,0 +1,11 @@
+{
+  "name": "coderune",
+  "displayName": "CodeRune",
+  "description": "Revisa código, investiga problemas e conduz refatorações e desenvolvimento orientado por OpenSpec.",
+  "version": "1.0.0",
+  "repository": "https://github.com/abreuph/plugins",
+  "homepage": "https://github.com/abreuph/plugins/tree/main/plugins/coderune",
+  "keywords": ["code-review", "refactoring", "openspec", "development"],
+  "skills": "./skills",
+  "agents": "./agents"
+}

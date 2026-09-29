@@ -1,0 +1,63 @@
+# Expansão de Domínio
+
+Skill orquestradora para análise técnica multidomínio com estágios progressivos.
+
+## Subagentes e técnicas
+
+- **Satoru Gojo — Muryō Kūsho (無量空処)**: arquitetura, contexto, fluxos, regras de negócio, integrações e visão sistêmica.
+- **Sukuna — Fukuma Mizushi (伏魔御厨子)**: bugs, riscos, segurança, performance, edge cases, confiabilidade e análise adversarial.
+- **Bestofriend — terceiro estágio**: ativado quando Gojo e Sukuna deixam uma divergência importante ou falta evidência decisiva.
+  - **Yuji + Todo** trabalham sempre juntos: execução concreta + correlação tática de hipóteses.
+- **Yuta — Copy** é separado do Bestofriend e atua como subagente independente para reutilizar/adaptar seletivamente técnicas de Gojo, Sukuna ou dos módulos já ativados.
+
+## Módulos incluídos
+
+- projeto/arquitetura;
+- funcionalidade e negócio;
+- infraestrutura/desempenho;
+- banco de dados;
+- branch/task/diff/RD;
+- qualidade e riscos;
+- segurança;
+- testes e confiabilidade;
+- APIs e integrações;
+- dívida técnica/manutenibilidade.
+
+## Modos
+
+- `scan` — reconhecimento rápido;
+- `deep` — análise aprofundada de um domínio;
+- `duel` — Muryō Kūsho × Fukuma Mizushi;
+- `bestofriend` — Yuji + Todo trabalhando juntos;
+- `copy` — Yuta independente, copiando/adaptando uma técnica específica;
+- `full-domain` — auditoria multidomínio progressiva.
+
+A skill carrega módulos e subagentes sob demanda para reduzir consumo de contexto e evita duplicar análises.
+
+## Scripts multiplataforma
+
+A auditoria de sistema/Docker agora detecta a plataforma automaticamente:
+
+```text
+scripts/
+├── collect-system-audit.py              # launcher automático
+├── common/
+│   ├── project_inventory.py              # Windows/Linux/macOS
+│   └── sql_guard.py                      # Windows/Linux/macOS
+├── linux/
+│   └── collect-system-docker-audit.sh
+├── macos/
+│   └── collect-system-docker-audit.sh
+├── windows/
+│   └── collect-system-docker-audit.ps1
+└── postgres/
+    └── readonly-audit.sql                # PostgreSQL em qualquer SO
+```
+
+Uso recomendado:
+
+```bash
+python scripts/collect-system-audit.py --window 24h --samples 3
+```
+
+O launcher usa Linux, macOS ou Windows conforme o ambiente atual. No Windows ele chama PowerShell nativo; WSL não é necessário. Os caminhos antigos foram mantidos como wrappers para compatibilidade com a versão anterior da skill.

@@ -1,0 +1,72 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "abreuph",
+  "description": "Marketplace pessoal de plugins e skills para desenvolvimento, análise e manutenção de software.",
+  "owner": {
+    "name": "Pedro Henrique Abreu da Silva",
+    "url": "https://github.com/abreuph"
+  },
+  "metadata": {
+    "description": "Marketplace pessoal de plugins e skills para desenvolvimento, análise e manutenção de software.",
+    "version": "1.0.0",
+    "pluginRoot": "plugins"
+  },
+  "plugins": [
+    {
+      "name": "coderune",
+      "source": "./plugins/coderune",
+      "description": "Revisa código, investiga problemas e conduz refatorações e desenvolvimento orientado por OpenSpec.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Pedro Henrique Abreu da Silva",
+        "url": "https://github.com/abreuph"
+      },
+      "category": "developer-tools",
+      "homepage": "https://github.com/abreuph/plugins/tree/main/plugins/coderune",
+      "keywords": [
+        "code-review",
+        "refactoring",
+        "openspec",
+        "development"
+      ]
+    },
+    {
+      "name": "expansao-de-dominio",
+      "source": "./plugins/expansao-de-dominio",
+      "description": "Orquestra análises profundas de projetos, arquitetura, dados, infraestrutura, segurança e entregas técnicas.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Pedro Henrique Abreu da Silva",
+        "url": "https://github.com/abreuph"
+      },
+      "category": "developer-tools",
+      "homepage": "https://github.com/abreuph/plugins/tree/main/plugins/expansao-de-dominio",
+      "keywords": [
+        "analysis",
+        "architecture",
+        "infrastructure",
+        "security",
+        "database"
+      ]
+    },
+    {
+      "name": "sharingan",
+      "source": "./plugins/sharingan",
+      "description": "Cataloga, replica e transplanta funcionalidades de projetos autorizados com validações de segurança.",
+      "version": "1.2.0",
+      "author": {
+        "name": "Carsio Eddyo",
+        "url": "https://github.com/carsio"
+      },
+      "category": "developer-tools",
+      "homepage": "https://github.com/abreuph/plugins/tree/main/plugins/sharingan",
+      "keywords": [
+        "catalog",
+        "mirror",
+        "transplant",
+        "rebrand",
+        "validation"
+      ]
+    }
+  ]
+}
