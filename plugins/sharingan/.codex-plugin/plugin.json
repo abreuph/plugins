@@ -1,13 +1,13 @@
 {
   "name": "sharingan",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "description": "Cataloga, replica e transplanta funcionalidades de projetos autorizados com validações de segurança.",
   "author": {
-    "name": "Carsio Eddyo",
-    "url": "https://github.com/carsio"
+    "name": "Pedro Henrique Abreu da Silva e Carsio Eddyo",
+    "url": "https://github.com/abreuph/plugins"
   },
-  "homepage": "https://github.com/carsio/plugins/tree/main/plugins/sharingan",
-  "repository": "https://github.com/carsio/plugins",
+  "homepage": "https://github.com/abreuph/plugins/tree/main/plugins/sharingan",
+  "repository": "https://github.com/abreuph/plugins",
   "license": "MIT",
   "keywords": ["catalog", "mirror", "transplant", "rebrand", "validation"],
   "skills": "./skills/",
@@ -15,10 +15,10 @@
     "displayName": "Sharingan",
     "shortDescription": "Catálogo, réplica e transplante de funcionalidades.",
     "longDescription": "Cataloga e transfere funcionalidades entre projetos autorizados, preservando licenças e evitando segredos, histórico e artefatos descartáveis.",
-    "developerName": "Carsio Eddyo",
+    "developerName": "Pedro Henrique Abreu da Silva e Carsio Eddyo",
     "category": "Developer Tools",
     "capabilities": ["Interactive", "Write"],
-    "websiteURL": "https://github.com/carsio/plugins",
+    "websiteURL": "https://github.com/abreuph/plugins",
     "composerIcon": "./assets/logo.png",
     "logo": "./assets/logo.png",
     "defaultPrompt": "Catalogue as funcionalidades deste projeto autorizado."

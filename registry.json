@@ -46,7 +46,7 @@
       "name": "sharingan",
       "displayName": "Sharingan",
       "description": "Cataloga, replica e transplanta funcionalidades de projetos autorizados com validações de segurança.",
-      "version": "1.2.0",
+      "version": "1.2.1",
       "category": "developer-tools",
       "keywords": ["catalog", "mirror", "transplant", "rebrand", "validation"],
       "dir": "sharingan",
@@ -54,8 +54,8 @@
       "homepage": "https://github.com/abreuph/plugins/tree/main/plugins/sharingan",
       "repository": "https://github.com/abreuph/plugins",
       "author": {
-        "name": "Carsio Eddyo",
-        "url": "https://github.com/carsio"
+        "name": "Pedro Henrique Abreu da Silva e Carsio Eddyo",
+        "url": "https://github.com/abreuph/plugins"
       },
       "license": "MIT",
       "origin": "https://github.com/carsio/plugins/tree/main/plugins/sharingan"

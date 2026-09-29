@@ -1,10 +1,10 @@
 {
   "name": "sharingan",
   "description": "Cataloga, replica e transplanta funcionalidades de projetos autorizados com validações de segurança.",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "author": {
-    "name": "Carsio Eddyo",
-    "url": "https://github.com/carsio"
+    "name": "Pedro Henrique Abreu da Silva e Carsio Eddyo",
+    "url": "https://github.com/abreuph/plugins"
   },
   "license": "MIT"
 }
