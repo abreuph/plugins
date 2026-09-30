@@ -45,6 +45,6 @@ After confirmed edits, re-read all artifacts and check coherence. Report revised
 
 - missing planning artifacts → complete them with a new planning request;
 - implementation must catch up → `forge apply <change>`;
-- everything is implemented → `forge archive <change>`.
+- everything is implemented → report that planning and implementation are aligned; no automatic next workflow is required.
 
 Do not execute the next action automatically.

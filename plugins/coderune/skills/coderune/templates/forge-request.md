@@ -4,7 +4,7 @@ Use this optional template to describe a change handled by CodeRune's self-conta
 
 ## Requested Forge action
 
-`explore` / `propose` / `update` / `apply` / `sync` / `archive`
+`explore` / `propose` / `update` / `apply`
 
 ## Change
 

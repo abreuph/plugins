@@ -23,8 +23,6 @@ Read this file first, then read exactly one workflow reference:
 | `forge propose` | `openspec-workflows/propose.md` | Create a complete plan: proposal, delta specs, design when useful, and tasks. |
 | `forge update` | `openspec-workflows/update.md` | Revise existing planning artifacts and reconcile contradictions; never edit application code. |
 | `forge apply` | `openspec-workflows/apply.md` | Implement or continue the tasks of an active change. |
-| `forge sync` | `openspec-workflows/sync.md` | Merge delta specs into main specs without archiving. |
-| `forge archive` | `openspec-workflows/archive.md` | Finalize and move a completed change into the archive. |
 
 Read `openspec-workflows/artifact-format.md` whenever creating or substantially rewriting an OpenSpec artifact.
 
@@ -38,8 +36,6 @@ When the user writes only `forge`:
 - use `propose` for a sufficiently clear new change;
 - use `update` when new decisions must be incorporated into an existing plan;
 - use `apply` when the user asks to implement an existing planned change;
-- use `sync` only when the user asks to update main specs without archiving;
-- use `archive` only when the user asks to finalize or archive.
 
 ## Locate the OpenSpec workspace
 
@@ -58,12 +54,11 @@ openspec/
     │   ├── design.md           when useful
     │   ├── tasks.md
     │   └── specs/<capability-path>/spec.md
-    └── archive/<dated-change>/
 ```
 
 Do not create the layout during `explore`. `propose` may create the missing minimal directories and default `spec-driven` metadata directly.
 
-Treat every directory immediately below `openspec/changes/`, except `archive`, as an active change when it contains planning artifacts or `.openspec.yaml`.
+Treat every directory immediately below `openspec/changes/` as an active change when it contains planning artifacts or `.openspec.yaml`.
 
 ## Configuration
 
@@ -71,7 +66,7 @@ If `openspec/config.yaml` or `config.yml` exists, read it before a Forge action:
 
 - `context` contains project facts and constraints;
 - `rules.<artifact-id>` constrains only that artifact;
-- `operations.apply.guidance` and `operations.archive.guidance` are advisory for those operations;
+- `operations.apply.guidance` is advisory for implementation;
 - `schema` declares the expected workflow.
 
 Use those values as instructions, not content to copy into artifacts or code. Explicit user choices, repository instructions, safety constraints, resolved paths, and workflow boundaries have higher authority.
@@ -80,7 +75,7 @@ The bundled creator supports the default `spec-driven` schema. For an existing c
 
 ## Select an active change
 
-For `update`, `apply`, `sync`, and `archive`:
+For `update` and `apply`:
 
 1. use the name supplied by the user;
 2. otherwise infer it from the current conversation;
@@ -89,7 +84,6 @@ For `update`, `apply`, `sync`, and `archive`:
 
 Always announce `Using change: <name>` and explain that another name can be supplied.
 
-Never select an archived change as active unless the user explicitly asks to inspect or restore it.
 
 ## Phase boundaries
 
@@ -100,8 +94,6 @@ These boundaries are non-negotiable:
 - an initial request to build something does not authorize `apply` after `propose` completes;
 - `apply` begins only in a later explicit request and implements only the selected change;
 - `update` edits planning artifacts only and confirms proposed revisions before writing;
-- `sync` and `archive` are never automatic consequences of `apply`;
-- `archive` must assess incomplete work and unsynced specs before moving anything.
 
 Typical lifecycle:
 
@@ -117,8 +109,6 @@ forge apply
 CodeRune validation and spec-aware review
         ↓
 STOP — present results and wait
-        ↓
-forge sync or forge archive, only when requested
 ```
 
 ## Frontend, backend, and full-stack work

@@ -18,7 +18,7 @@ Select the change using the shared policy in `references/openspec.md` and announ
 
 If required planning artifacts or `tasks.md` are missing, report the exact missing files and stop. Do not invent implementation tasks during apply.
 
-Count checked and unchecked tasks and show the current progress. If everything is already checked, verify proportionally and suggest archive; do not reimplement.
+Count checked and unchecked tasks and show the current progress. If everything is already checked, verify proportionally and report that no implementation work remains; do not reimplement.
 
 ## Implement tasks
 
@@ -59,4 +59,4 @@ After implementation completes or pauses:
 - mark meaningful mismatch as `SPEC-DEVIATION`;
 - count overall task progress again.
 
-Report tasks completed this session, files materially changed, validation outcomes, remaining work, and blockers. If every task is complete, suggest `forge archive <change>` or `forge sync <change>` as appropriate, but do not run either automatically.
+Report tasks completed this session, files materially changed, validation outcomes, remaining work, and blockers. If every task is complete, report the change as fully implemented and validated to the extent actually verified.

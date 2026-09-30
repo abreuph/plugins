@@ -90,8 +90,6 @@ A CodeRune pode ser usada para:
 - `forge propose` para criar proposta, specs, design e tarefas;
 - `forge update` para revisar o planejamento;
 - `forge apply` para implementar as tarefas;
-- `forge sync` para atualizar as specs principais;
-- `forge archive` para finalizar uma mudança.
 
 ## Subagentes CodeRune
 
@@ -122,7 +120,7 @@ Os contratos detalhados estão em `agents/`.
 
 ## Forge e OpenSpec
 
-A CodeRune inclui dentro da própria pasta os fluxos OpenSpec necessários para explorar, propor, atualizar, aplicar, sincronizar e arquivar mudanças.
+A CodeRune inclui dentro da própria pasta os fluxos OpenSpec principais para explorar, propor, atualizar e aplicar mudanças.
 
 Não é necessário instalar plugin, skills `openspec-*`, CLI OpenSpec, Node.js ou qualquer dependência adicional. Se o CLI já existir no projeto, ele pode ser usado apenas como validação opcional.
 
@@ -168,11 +166,9 @@ coderune/
 │   ├── openspec.md
 │   ├── openspec-workflows/
 │   │   ├── apply.md
-│   │   ├── archive.md
 │   │   ├── artifact-format.md
 │   │   ├── explore.md
 │   │   ├── propose.md
-│   │   ├── sync.md
 │   │   └── update.md
 │   ├── refactoring.md
 │   ├── review.md
