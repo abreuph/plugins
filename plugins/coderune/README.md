@@ -191,3 +191,21 @@ Os templates apresentados ao usuário ficam em português.
 O objetivo da CodeRune não é encontrar a maior quantidade possível de problemas nem reescrever todo o projeto.
 
 O objetivo é identificar os problemas que realmente importam e melhorar o software com mudanças pequenas, seguras, verificáveis e justificadas.
+
+## Comandos conversacionais
+
+`$coderune help`, `review`, `refactor`, `forge explore`, `forge propose`, `forge update`, `forge apply`.
+
+## Slash commands
+
+No Cursor e no Claude, os slash commands ficam visíveis pelo diretório `commands/`:
+
+| Slash command | `$coderune` | Modo |
+| --- | --- | --- |
+| `/coderune-help` | `help` | ajuda/orquestração |
+| `/coderune-review` | `review` | Review |
+| `/coderune-refactor` | `refactor` | Refactor |
+| `/coderune-explore` | `forge explore` | Forge / Explore |
+| `/coderune-propose` | `forge propose` | Forge / Propose |
+| `/coderune-update` | `forge update` | Forge / Update |
+| `/coderune-apply` | `forge apply` | Forge / Apply |

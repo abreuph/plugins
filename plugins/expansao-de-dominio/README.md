@@ -61,3 +61,21 @@ python scripts/collect-system-audit.py --window 24h --samples 3
 ```
 
 O launcher usa Linux, macOS ou Windows conforme o ambiente atual. No Windows ele chama PowerShell nativo; WSL não é necessário. Os caminhos antigos foram mantidos como wrappers para compatibilidade com a versão anterior da skill.
+
+## Comandos conversacionais
+
+`$dominio help`, `scan`, `deep`, `duel`, `bestofriend`, `copy`, `full-domain`.
+
+## Slash commands
+
+No Cursor e no Claude, os slash commands ficam visíveis pelo diretório `commands/`:
+
+| Slash command | `$dominio` | Modo |
+| --- | --- | --- |
+| `/dominio-help` | `help` | ajuda/orquestração |
+| `/dominio-scan` | `scan` | Scan |
+| `/dominio-deep` | `deep` | Deep |
+| `/dominio-duel` | `duel` | Muryō Kūsho × Fukuma Mizushi |
+| `/dominio-bestofriend` | `bestofriend` | Yuji + Todo |
+| `/dominio-copy` | `copy` | Yuta / Copy |
+| `/dominio-full` | `full-domain` | auditoria multidomínio |

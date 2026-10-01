@@ -68,6 +68,23 @@ Para tarefas pequenas, mantenha a descoberta pequena. Para mudanças cross-modul
 
 Nunca invente tecnologia, versão, comando ou resultado de validação.
 
+
+## Comandos conversacionais
+
+Aceite os comandos abaixo como atalhos explícitos de roteamento:
+
+```text
+$coderune help
+$coderune review <alvo>
+$coderune refactor <alvo>
+$coderune forge explore <ideia ou problema>
+$coderune forge propose <mudança>
+$coderune forge update <mudança e nova decisão>
+$coderune forge apply <mudança existente>
+```
+
+`help` mostra os modos disponíveis. `review` e `refactor` selecionam os modos homônimos; os comandos `forge` respeitam integralmente os limites de fase descritos abaixo.
+
 ## Modos principais
 
 ### Review

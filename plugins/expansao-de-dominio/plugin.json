@@ -1,7 +1,7 @@
 {
   "name": "expansao-de-dominio",
-  "description": "Orquestra análises profundas de projetos, arquitetura, dados, infraestrutura, segurança e entregas técnicas.",
-  "version": "1.0.0",
+  "description": "Orquestra análises profundas de projetos, arquitetura, dados, infraestrutura e segurança, com Gojo, Sukuna, Bestofriend, Yuta e comandos $dominio.",
+  "version": "1.1.0",
   "author": {
     "name": "Pedro Henrique Abreu da Silva",
     "url": "https://github.com/abreuph"

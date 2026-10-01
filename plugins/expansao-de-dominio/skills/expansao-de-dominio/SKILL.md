@@ -99,6 +99,23 @@ Leia `agents/yuta.md` somente quando Copy for necessário ou quando o usuário p
 
 Ativar o revisor somente quando a segunda perspectiva puder mudar materialmente a conclusão.
 
+
+## Comandos conversacionais
+
+Aceite os comandos abaixo como atalhos explícitos de roteamento:
+
+```text
+$dominio help
+$dominio scan <alvo>
+$dominio deep <alvo>
+$dominio duel <problema>
+$dominio bestofriend <divergência>
+$dominio copy <técnica e contexto>
+$dominio full-domain <alvo>
+```
+
+`help` mostra os modos disponíveis. Os demais comandos selecionam diretamente o modo correspondente, preservando as regras de segurança operacional e carregamento progressivo de contexto.
+
 ## Modos de uso
 
 ### `scan`
