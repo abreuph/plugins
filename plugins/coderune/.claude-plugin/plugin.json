@@ -8,7 +8,13 @@
   },
   "homepage": "https://github.com/abreuph/plugins/tree/main/plugins/coderune",
   "repository": "https://github.com/abreuph/plugins",
-  "keywords": ["code-review", "refactoring", "openspec", "development"],
+  "keywords": [
+    "code-review",
+    "refactoring",
+    "openspec",
+    "development"
+  ],
   "skills": "./skills/",
-  "agents": "./agents/"
+  "agents": "./agents/",
+  "icon": "./assets/logo.png"
 }

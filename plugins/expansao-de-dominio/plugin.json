@@ -5,5 +5,6 @@
   "author": {
     "name": "Pedro Henrique Abreu da Silva",
     "url": "https://github.com/abreuph"
-  }
+  },
+  "icon": "./assets/logo.png"
 }

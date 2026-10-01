@@ -8,7 +8,14 @@
   },
   "homepage": "https://github.com/abreuph/plugins/tree/main/plugins/expansao-de-dominio",
   "repository": "https://github.com/abreuph/plugins",
-  "keywords": ["analysis", "architecture", "infrastructure", "security", "database"],
+  "keywords": [
+    "analysis",
+    "architecture",
+    "infrastructure",
+    "security",
+    "database"
+  ],
   "skills": "./skills/",
-  "agents": "./agents/"
+  "agents": "./agents/",
+  "icon": "./assets/logo.png"
 }
