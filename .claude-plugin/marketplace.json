@@ -67,6 +67,26 @@
         "rebrand",
         "validation"
       ]
+    },
+    {
+      "name": "animated-slides",
+      "source": "./plugins/animated-slides",
+      "description": "Cria apresentações e vídeos animados completos com Remotion ou HyperFrames, incluindo roteiro, narração, trilha, legendas, transições e renderização final.",
+      "version": "0.1.0",
+      "author": {
+        "name": "Pedro Henrique Abreu da Silva",
+        "url": "https://github.com/abreuph"
+      },
+      "category": "creative-tools",
+      "homepage": "https://github.com/abreuph/plugins/tree/main/plugins/animated-slides",
+      "keywords": [
+        "animated-slides",
+        "remotion",
+        "hyperframes",
+        "video",
+        "motion-graphics",
+        "voiceover"
+      ]
     }
   ]
 }

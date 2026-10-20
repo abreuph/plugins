@@ -16,6 +16,11 @@
       "name": "sharingan",
       "source": "./plugins/sharingan",
       "description": "Cataloga, replica e transplanta funcionalidades de projetos autorizados com validações de segurança."
+    },
+    {
+      "name": "animated-slides",
+      "source": "./plugins/animated-slides",
+      "description": "Cria apresentações e vídeos animados completos com Remotion ou HyperFrames, incluindo roteiro, narração, trilha, legendas, transições e renderização final."
     }
   ]
 }

@@ -63,6 +63,25 @@
       "source": "./plugins/sharingan",
       "homepage": "https://github.com/abreuph/plugins/tree/main/plugins/sharingan",
       "repository": "https://github.com/abreuph/plugins"
+    },
+    {
+      "name": "animated-slides",
+      "displayName": "JoJoRemotion",
+      "description": "Cria apresentações e vídeos animados completos com Remotion ou HyperFrames, incluindo roteiro, narração, trilha, legendas, transições e renderização final.",
+      "version": "0.1.0",
+      "category": "creative-tools",
+      "keywords": [
+        "animated-slides",
+        "remotion",
+        "hyperframes",
+        "video",
+        "motion-graphics",
+        "voiceover"
+      ],
+      "dir": "animated-slides",
+      "source": "./plugins/animated-slides",
+      "homepage": "https://github.com/abreuph/plugins/tree/main/plugins/animated-slides",
+      "repository": "https://github.com/abreuph/plugins"
     }
   ]
 }
