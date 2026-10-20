@@ -1,14 +1,14 @@
 ---
-name: animated-slides
+name: jojo-remotion-frame
 description: >-
   Cria e edita apresentações, slides e vídeos animados completos com Remotion ou HyperFrames, incluindo roteiro, storyboard, narração, trilha, efeitos sonoros, legendas, transições, preview e render final. Use para decks interativos, vídeos narrados, motion graphics e adaptações entre apresentação e vídeo.
 ---
 
-# JoJoRemotion
+# JojoRemotionFrame
 
 Produza apresentações interativas ou vídeos animados prontos para entrega. Preserve a stack, a identidade visual e as convenções do projeto quando já existirem; em um projeto novo, escolha o formato e o framework pela entrega pedida.
 
-Esta skill é a orquestradora. Ela mesma executa alterações simples e localizadas. Para trabalhos complexos, escolhe apenas um especialista: **JoJo/Star Platinum** para Remotion ou **DIO/The World** para HyperFrames.
+Esta skill é a orquestradora **JojoRemotionFrame**. Ela mesma executa alterações simples e localizadas. Para trabalhos complexos, escolhe apenas um especialista: **JoJo/Star Platinum**, o subagente Remotion, ou **DIO/The World**, o subagente HyperFrames. Não confunda a skill `$jojo-remotion-frame` com o subagente JoJo.
 
 ## Escolher o modo
 

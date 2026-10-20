@@ -1,4 +1,4 @@
 interface:
   display_name: "JoJoRemotion"
   short_description: "JoJo/Star Platinum e DIO/The World"
-  default_prompt: "Use $animated-slides para editar diretamente mudanças simples ou delegar produções complexas ao especialista do framework."
+  default_prompt: "Use $jojo-remotion-frame para editar diretamente mudanças simples ou delegar produções complexas ao especialista do framework."

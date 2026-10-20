@@ -1,0 +1,7 @@
+interface:
+  display_name: "JojoRemotionFrame"
+  short_description: "JoJo/Star Platinum e DIO/The World"
+  icon_small: "./assets/logo.png"
+  icon_large: "./assets/logo.png"
+  brand_color: "#9A22FF"
+  default_prompt: "Use $jojo-remotion-frame para editar diretamente mudanças simples ou delegar produções complexas ao especialista do framework."

@@ -1,7 +1,7 @@
 {
   "name": "animated-slides",
   "description": "Cria e edita apresentações e vídeos animados com Remotion ou HyperFrames, executando ajustes simples diretamente e delegando produções complexas a especialistas.",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "author": {
     "name": "Pedro Henrique Abreu da Silva",
     "url": "https://github.com/abreuph"
@@ -28,7 +28,7 @@
       "Write"
     ],
     "websiteURL": "https://github.com/abreuph/plugins",
-    "defaultPrompt": "Use $animated-slides para editar diretamente mudanças simples ou delegar produções complexas ao especialista do framework."
+    "defaultPrompt": "Use $jojo-remotion-frame para editar diretamente mudanças simples ou delegar produções complexas ao especialista do framework."
   },
   "icon": "./assets/logo.png",
   "logo": "./assets/logo.png",
