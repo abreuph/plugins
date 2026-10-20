@@ -1,7 +1,7 @@
 interface:
   display_name: "JoJoRemotion"
-  short_description: "Slides e vídeos animados completos"
+  short_description: "JoJo/Star Platinum e DIO/The World"
   icon_small: "./assets/logo.png"
   icon_large: "./assets/logo.png"
   brand_color: "#9A22FF"
-  default_prompt: "Use $animated-slides para criar uma apresentação ou vídeo animado completo com visual, voz, áudio, legendas e render final."
+  default_prompt: "Use $animated-slides para editar diretamente mudanças simples ou delegar produções complexas ao especialista do framework."

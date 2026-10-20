@@ -1,8 +1,8 @@
 {
   "name": "animated-slides",
   "displayName": "JoJoRemotion",
-  "description": "Cria apresentações e vídeos animados completos com Remotion ou HyperFrames, incluindo roteiro, narração, trilha, legendas, transições e renderização final.",
-  "version": "0.1.0",
+  "description": "Cria e edita apresentações e vídeos animados com Remotion ou HyperFrames, executando ajustes simples diretamente e delegando produções complexas a especialistas.",
+  "version": "0.2.0",
   "repository": "https://github.com/abreuph/plugins",
   "homepage": "https://github.com/abreuph/plugins/tree/main/plugins/animated-slides",
   "keywords": [
@@ -14,5 +14,6 @@
     "voiceover"
   ],
   "skills": "./skills",
+  "agents": "./agents",
   "icon": "./assets/logo.png"
 }

@@ -8,6 +8,8 @@ description: >-
 
 Produza apresentações interativas ou vídeos animados prontos para entrega. Preserve a stack, a identidade visual e as convenções do projeto quando já existirem; em um projeto novo, escolha o formato e o framework pela entrega pedida.
 
+Esta skill é a orquestradora. Ela mesma executa alterações simples e localizadas. Para trabalhos complexos, escolhe apenas um especialista: **JoJo/Star Platinum** para Remotion ou **DIO/The World** para HyperFrames.
+
 ## Escolher o modo
 
 | Entrega | Direção |
@@ -18,6 +20,34 @@ Produza apresentações interativas ou vídeos animados prontos para entrega. Pr
 | Projeto Remotion/React existente ou escolha explícita por Remotion | Rota Remotion |
 
 Não migre um projeto existente entre frameworks sem pedido explícito. Se ambos forem viáveis em um projeto novo, prefira HyperFrames para vídeo completo e Remotion para uma apresentação React já integrada à aplicação.
+
+## Editar diretamente ou delegar
+
+Faça diretamente uma alteração pequena e bem delimitada em projeto existente. Não inicie entrevista, não reconstrua o storyboard e não delegue apenas porque há vídeo envolvido.
+
+Descubra primeiro o framework real pelas dependências, configurações e composições do projeto; a escolha explícita do usuário prevalece. Um pedido explícito por JoJo ou DIO seleciona o especialista correspondente somente quando ele for compatível com o framework. Se houver conflito, esclareça a intenção sem migrar implicitamente.
+
+São edições diretas típicas:
+
+- trocar texto, cor, fonte, imagem, áudio ou legenda;
+- ajustar posição, escala, enquadramento, duração, volume ou velocidade;
+- suavizar ou intensificar uma animação existente;
+- remover, duplicar ou reordenar uma cena simples;
+- corrigir overflow, safe area, sincronismo localizado ou erro evidente;
+- executar preview, render ou validação já configurados.
+
+Delegue quando houver criação de várias cenas, direção narrativa, sincronização extensa com voz, mixagem completa, mudança arquitetural, diagnóstico difícil, refatoração ampla ou conversão entre frameworks.
+
+| Trabalho complexo | Especialista |
+| --- | --- |
+| Remotion, React, `@remotion/player`, composição por frames | **JoJo — Star Platinum** (`agents/jojo.md`) |
+| HyperFrames, composição HTML, workflows, mídia e render pela CLI | **DIO — The World** (`agents/dio.md`) |
+
+Antes de delegar, leia somente o arquivo do especialista escolhido. Dê a ele objetivo, escopo, arquivos relevantes, restrições e validação esperada. A skill principal preserva a decisão final e consolida a entrega.
+
+Envie um pacote de contexto curto com: objetivo, framework, caminho do projeto, entrega esperada, arquivos relevantes, escopo exclusivo de escrita, inputs e assets, restrições visuais e de áudio, validação exigida, riscos e suposições conhecidas.
+
+Não acione os dois especialistas sobre os mesmos arquivos ao mesmo tempo. Em uma conversão entre frameworks, use handoff sequencial: o especialista da origem analisa sem escrever e documenta timeline, assets e comportamento; depois o especialista do destino implementa a conversão em escopo definido. Se o ambiente não suportar subagentes, execute o mesmo papel como um passe interno.
 
 ## Antes de produzir
 
@@ -39,11 +69,11 @@ Não migre um projeto existente entre frameworks sem pedido explícito. Se ambos
 
 ## Rota Remotion
 
-Leia [references/remotion.md](references/remotion.md) antes de editar uma composição Remotion, um player React ou a arquitetura `src/presentation` descrita pela skill original.
+Leia [references/remotion.md](references/remotion.md) antes de editar uma composição Remotion, um player React ou a arquitetura `src/presentation` descrita pela skill original. Para trabalho complexo, leia também [agents/jojo.md](agents/jojo.md) e delegue ao JoJo/Star Platinum.
 
 ## Rota HyperFrames
 
-Leia [references/hyperframes.md](references/hyperframes.md) e use a skill `hyperframes` como ponto de entrada obrigatório. Deixe o roteador oficial escolher o workflow; esta skill define o resultado criativo, não substitui os contratos do HyperFrames.
+Leia [references/hyperframes.md](references/hyperframes.md) e use a skill `hyperframes` como ponto de entrada obrigatório. Deixe o roteador oficial escolher o workflow; esta skill define o resultado criativo, não substitui os contratos do HyperFrames. Para trabalho complexo, leia também [agents/dio.md](agents/dio.md) e delegue ao DIO/The World.
 
 Se `hyperframes` não estiver disponível, informe a limitação e siga com Remotion somente quando isso preservar a intenção do usuário.
 

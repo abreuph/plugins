@@ -8,7 +8,7 @@ compatíveis com diferentes plataformas.
 
 | Plugin | Descrição | Versão |
 | --- | --- | --- |
-| [JoJoRemotion](plugins/animated-slides) | Apresentações e vídeos animados completos com Remotion ou HyperFrames. | `0.1.0` |
+| [JoJoRemotion](plugins/animated-slides) | Criação e edição audiovisual com especialistas em Remotion e HyperFrames. | `0.2.0` |
 | [CodeRune](plugins/coderune) | Revisão de código, investigação, refatoração e fluxos OpenSpec. | `1.0.0` |
 | [Expansão de Domínio](plugins/expansao-de-dominio) | Análise multidomínio de projetos, arquitetura, dados, infraestrutura e segurança. | `1.0.0` |
 | [Sharingan](plugins/sharingan) | Catálogo, réplica e transplante seguro de funcionalidades autorizadas. | `1.2.2` |
