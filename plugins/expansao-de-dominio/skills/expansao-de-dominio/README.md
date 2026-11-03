@@ -9,6 +9,7 @@ Skill orquestradora para análise técnica multidomínio com estágios progressi
 - **Bestofriend — terceiro estágio**: ativado quando Gojo e Sukuna deixam uma divergência importante ou falta evidência decisiva.
   - **Yuji + Todo** trabalham sempre juntos: execução concreta + correlação tática de hipóteses.
 - **Yuta — Copy** é separado do Bestofriend e atua como subagente independente para reutilizar/adaptar seletivamente técnicas de Gojo, Sukuna ou dos módulos já ativados.
+- **Maki — Restrição Celestial** verifica independentemente evidências, escopo, contradições e risco residual sem repetir toda a análise.
 
 ## Módulos incluídos
 
@@ -22,6 +23,10 @@ Skill orquestradora para análise técnica multidomínio com estágios progressi
 - testes e confiabilidade;
 - APIs e integrações;
 - dívida técnica/manutenibilidade.
+- impacto de mudança, blast radius e rollback;
+- capacidade de produto e decisões pendentes;
+- documentação/contexto e configuração MCP;
+- verificação independente de evidências.
 
 ## Modos
 
@@ -31,6 +36,9 @@ Skill orquestradora para análise técnica multidomínio com estágios progressi
 - `bestofriend` — Yuji + Todo trabalhando juntos;
 - `copy` — Yuta independente, copiando/adaptando uma técnica específica;
 - `full-domain` — auditoria multidomínio progressiva.
+- `impact` — impacto em código, dados, interfaces, testes, documentação e entrega;
+- `capability` — intenção de produto transformada em capacidade analisável;
+- `verify` — verificação independente por Maki.
 
 A skill carrega módulos e subagentes sob demanda para reduzir consumo de contexto e evita duplicar análises.
 

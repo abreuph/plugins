@@ -10,7 +10,7 @@
     {
       "name": "expansao-de-dominio",
       "source": "./plugins/expansao-de-dominio",
-      "description": "Orquestra análises profundas de projetos, arquitetura, dados, infraestrutura, segurança e entregas técnicas."
+      "description": "Orquestra análises multidomínio com impacto, capacidade de produto, evidências rastreáveis e verificação independente por Maki."
     },
     {
       "name": "sharingan",

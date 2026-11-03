@@ -29,8 +29,8 @@
     {
       "name": "expansao-de-dominio",
       "displayName": "Expansão de Domínio",
-      "description": "Orquestra análises profundas de projetos, arquitetura, dados, infraestrutura, segurança e entregas técnicas.",
-      "version": "1.0.0",
+      "description": "Orquestra análises multidomínio com impacto, capacidade de produto, evidências rastreáveis e verificação independente por Maki.",
+      "version": "1.2.0",
       "category": "developer-tools",
       "keywords": ["analysis", "architecture", "infrastructure", "security", "database"],
       "dir": "expansao-de-dominio",

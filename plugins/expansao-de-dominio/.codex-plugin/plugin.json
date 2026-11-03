@@ -1,7 +1,7 @@
 {
   "name": "expansao-de-dominio",
-  "version": "1.1.0",
-  "description": "Orquestra análises profundas de projetos, arquitetura, dados, infraestrutura e segurança, com Gojo, Sukuna, Bestofriend, Yuta e comandos $dominio.",
+  "version": "1.2.0",
+  "description": "Orquestra análises multidomínio com Gojo, Sukuna, Bestofriend, Yuta e verificação independente por Maki.",
   "author": {
     "name": "Pedro Henrique Abreu da Silva",
     "url": "https://github.com/abreuph"
@@ -18,8 +18,8 @@
   "skills": "./skills/",
   "interface": {
     "displayName": "Expansão de Domínio",
-    "shortDescription": "Análise multidomínio profunda e baseada em evidências.",
-    "longDescription": "Orquestra análises de projeto, regras de negócio, arquitetura, integrações, dados, infraestrutura, segurança, testes e entregas técnicas.",
+    "shortDescription": "Análise multidomínio com evidências verificadas.",
+    "longDescription": "Orquestra análises de projeto, produto, impacto, arquitetura, integrações, dados, infraestrutura, segurança e testes com verificação independente.",
     "developerName": "Pedro Henrique Abreu da Silva",
     "category": "Developer Tools",
     "capabilities": [
@@ -27,7 +27,7 @@
       "Write"
     ],
     "websiteURL": "https://github.com/abreuph/plugins",
-    "defaultPrompt": "Analise este projeto em profundidade e apresente conclusões rastreáveis."
+    "defaultPrompt": "Analise este projeto com os domínios necessários e use Maki para verificar conclusões materiais."
   },
   "icon": "./assets/logo.png",
   "logo": "./assets/logo.png",

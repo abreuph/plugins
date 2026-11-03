@@ -33,8 +33,8 @@
     {
       "name": "expansao-de-dominio",
       "source": "./plugins/expansao-de-dominio",
-      "description": "Orquestra análises profundas de projetos, arquitetura, dados, infraestrutura, segurança e entregas técnicas.",
-      "version": "1.0.0",
+      "description": "Orquestra análises multidomínio com impacto, capacidade de produto, evidências rastreáveis e verificação independente por Maki.",
+      "version": "1.2.0",
       "author": {
         "name": "Pedro Henrique Abreu da Silva",
         "url": "https://github.com/abreuph"

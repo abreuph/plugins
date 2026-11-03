@@ -1,4 +1,4 @@
 interface:
   display_name: "Expansão de Domínio"
-  short_description: "Muryō Kūsho, Fukuma Mizushi, Bestofriend e Copy"
-  default_prompt: "Use $expansao-de-dominio para analisar este contexto. Escolha apenas os módulos necessários. Use Satoru Gojo/Muryō Kūsho para visão sistêmica e Sukuna/Fukuma Mizushi para análise adversarial. Se houver divergência material ou falta de evidência, ative Bestofriend: Yuji + Todo trabalham juntos. Yuta/Copy é independente e deve ser ativado somente quando for útil reutilizar ou adaptar uma técnica especializada. Consolide uma única resposta baseada em evidências."
+  short_description: "Análise multidomínio com verificação independente"
+  default_prompt: "Use $expansao-de-dominio para analisar este contexto. Escolha apenas os módulos necessários. Use Satoru Gojo/Muryō Kūsho para visão sistêmica e Sukuna/Fukuma Mizushi para análise adversarial. Se houver divergência material, ative Bestofriend: Yuji + Todo. Use Yuta/Copy apenas para reuso seletivo. Em análises materiais, use Maki/Restrição Celestial para verificar evidências, escopo e risco residual. Consolide uma única resposta rastreável."
