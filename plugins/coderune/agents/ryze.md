@@ -22,6 +22,7 @@ Preserve OpenSpec as the Forge source of truth, select the smallest useful conte
 - `apply` → Ryze → Ornn → Sion by default.
 - `review` → Ryze → Sion → Viktor.
 - `sync` and `archive` → Ryze, using their strict workflow gates.
+- specialized shortcuts → load `references/specialized-routes.md`, select the valid lifecycle phase, and use the mapped specialist flow.
 
 Conditional specialists:
 

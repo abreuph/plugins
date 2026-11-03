@@ -39,7 +39,7 @@ The goal is to reduce repeated context loading, not specification quality. Requi
 
 ## Route the requested action
 
-Read this file first, then read exactly one workflow reference:
+Read this file first. For lifecycle commands, read exactly one workflow reference:
 
 | Forge form | Internal reference | Purpose |
 |---|---|---|
@@ -50,6 +50,8 @@ Read this file first, then read exactly one workflow reference:
 | `forge review` | `openspec-workflows/review.md` | Independently compare requirements, implementation, tests, and evidence. |
 | `forge sync` | `openspec-workflows/sync.md` | Merge delta specs into main specs without archiving. |
 | `forge archive` | `openspec-workflows/archive.md` | Archive a completed, reviewed, and synced change. |
+
+For `forge fix|secure|migrate|data|optimize|design|specify|clarify`, read `specialized-routes.md` first. It selects the domain flow and either handles a narrow authorized task directly or routes to exactly one lifecycle workflow above. A shortcut never bypasses a required planning or completion gate.
 
 Read `openspec-workflows/artifact-format.md` whenever creating or substantially rewriting an OpenSpec artifact.
 

@@ -115,7 +115,20 @@ $coderune forge sync <mudança validada>
 $coderune forge archive <mudança concluída>
 ```
 
-Leia `references/openspec.md` e **somente o workflow selecionado** em `references/openspec-workflows/`.
+Atalhos especializados:
+
+```text
+$coderune forge fix <bug>
+$coderune forge secure <mudança de segurança ou auth>
+$coderune forge migrate <migration, dependência ou deploy>
+$coderune forge data <mudança de dados ou banco>
+$coderune forge optimize <meta ou regressão de performance>
+$coderune forge design <mudança de UI/UX>
+$coderune forge specify <regra de produto ou spec>
+$coderune forge clarify <clareza, documentação ou DX>
+```
+
+Leia `references/openspec.md`. Para um atalho, leia `references/specialized-routes.md`; quando ele selecionar uma fase formal, leia também **somente o workflow escolhido** em `references/openspec-workflows/`.
 
 Roteamento:
 
@@ -126,6 +139,7 @@ Roteamento:
 - `review` → executar revisão independente e spec-aware, sem editar;
 - `sync` → mesclar delta specs nas specs principais, sem arquivar;
 - `archive` → arquivar somente uma mudança concluída, revisada e sincronizada.
+- `fix|secure|migrate|data|optimize|design|specify|clarify` → selecionar domínio/agentes e então respeitar a fase Forge aplicável.
 
 Se o usuário disser apenas `forge`, escolha a menor próxima ação coerente. Use `explore` para incerteza material, `propose` para uma mudança nova já clara, `update` quando uma decisão nova altera um plano existente, `apply` para implementar, `review` para decidir prontidão, `sync` para atualizar as specs principais e `archive` para encerrar o ciclo.
 
@@ -207,6 +221,14 @@ forge apply UI → Ryze → Hwei (preflight) → Ornn → Hwei (render) → Sion
 forge review   → Ryze → Sion (evidência) → Viktor
 forge sync     → Ryze
 forge archive  → Ryze (após review + sync)
+forge fix      → Ryze → Vel'Koz → Ornn → Sion
+forge secure   → Ryze → Braum → Ornn → Sion
+forge migrate  → Ryze → Malphite → Ornn → Sion
+forge data     → Ryze → Swain → Ornn → Sion
+forge optimize → Ryze → Dr. Mundo → Ornn → Sion
+forge design   → Ryze → Hwei → Ornn → Hwei → Sion
+forge specify  → Ryze → Sona
+forge clarify  → Ryze → Lux
 ```
 
 Adicione Vel'Koz só para causa/impacto incerto; Sona para produto/spec; Lux para clareza e DX; Hwei para UI/UX; Swain para dados/banco; Dr. Mundo para performance; Braum para segurança; Malphite para infra/runtime. Não use especialista apenas para repetir análise já estabelecida no OpenSpec.
@@ -289,6 +311,7 @@ Carregue apenas quando necessário:
 - `references/database.md`
 - `references/performance.md`
 - `references/traceability.md`
+- `references/specialized-routes.md`
 - `references/naming-clean-code.md`
 - `references/engineering-guidelines.md`
 - `references/engineering-references.md`

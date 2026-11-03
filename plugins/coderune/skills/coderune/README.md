@@ -94,6 +94,7 @@ A CodeRune pode ser usada para:
 - `forge review` para revisão independente contra spec e evidências;
 - `forge sync` para atualizar as specs principais sem arquivar;
 - `forge archive` para encerrar uma mudança aprovada e sincronizada;
+- `forge fix`, `secure`, `migrate`, `data`, `optimize`, `design`, `specify` e `clarify` como atalhos especializados;
 
 ## Subagentes CodeRune
 
@@ -127,11 +128,14 @@ forge apply UI      → Ryze → Hwei (preflight) → Ornn → Hwei (render) →
 forge review        → Ryze → Sion → Viktor
 forge sync          → Ryze
 forge archive       → Ryze (após review + sync)
-bug complexo        → Ryze → Vel'Koz → Ornn → Sion
-mudança de auth     → Ryze → Braum → Ornn → Sion
-migration/deploy    → Ryze → Malphite → Ornn → Sion
-mudança de dados    → Ryze → Swain → Ornn → Sion
-meta de performance → Ryze → Dr. Mundo → Ornn → Sion
+forge fix           → Ryze → Vel'Koz → Ornn → Sion
+forge secure        → Ryze → Braum → Ornn → Sion
+forge migrate       → Ryze → Malphite → Ornn → Sion
+forge data          → Ryze → Swain → Ornn → Sion
+forge optimize      → Ryze → Dr. Mundo → Ornn → Sion
+forge design        → Ryze → Hwei → Ornn → Hwei → Sion
+forge specify       → Ryze → Sona
+forge clarify       → Ryze → Lux
 ```
 
 Os contratos detalhados estão em `agents/`.
@@ -195,6 +199,7 @@ coderune/
 │   ├── database.md
 │   ├── performance.md
 │   ├── traceability.md
+│   ├── specialized-routes.md
 │   ├── openspec-workflows/
 │   │   ├── apply.md
 │   │   ├── artifact-format.md
