@@ -18,7 +18,15 @@ Esta skill é a orquestradora **JojoRemotionFrame**. Ela mesma executa alteraç�
 - `review` — revisar roteiro, storyboard ou composição sem render final;
 - `verify` — verificar independentemente o artefato final com Jolyne.
 
-São modos conversacionais, não comandos de shell nem slash commands.
+São modos conversacionais e também possuem shims de compatibilidade em `commands/`. Não execute a sintaxe `$jojo-remotion-frame` no shell.
+
+| Slash command | Modo |
+| --- | --- |
+| `/jojo-create` | `create` |
+| `/jojo-edit` | `edit` |
+| `/jojo-adapt` | `adapt` |
+| `/jojo-review` | `review` |
+| `/jojo-verify` | `verify` |
 
 ## Escolher o modo
 
