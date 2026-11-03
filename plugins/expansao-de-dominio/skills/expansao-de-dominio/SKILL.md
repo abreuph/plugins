@@ -22,6 +22,14 @@ Não executar todas as análises por padrão. Profundidade não significa carreg
 
 ## Subagentes e técnicas
 
+| Subagente | O que faz | Quando |
+| --- | --- | --- |
+| **Satoru Gojo** — Muryō Kūsho | Mapeia o sistema inteiro: arquitetura, fluxos, contratos, dados e regras de negócio, e propõe a hipótese principal | Entender o todo antes de aprofundar |
+| **Sukuna** — Fukuma Mizushi | Ataca as hipóteses: bugs, riscos, gargalos, segurança, concorrência e casos extremos | Confrontar o mapa do Gojo |
+| **Bestofriend** — Yuji + Todo | Yuji reproduz o cenário concreto; Todo cruza hipóteses e escolhe o próximo experimento | Divergência material ou evidência insuficiente |
+| **Yuta** — Copy | Reaproveita uma técnica de análise já disponível em outro contexto, sem recarregar tudo | Um método existente serve a um novo problema |
+| **Maki** — Restrição Celestial | Verifica de forma independente evidências, escopo e contradições de uma análise, sem refazê-la | Fim de `impact`, `verify`, `duel` e `full-domain` |
+
 ### Satoru Gojo — Muryō Kūsho
 
 Usar Gojo para compreender o todo e construir o mapa do sistema:

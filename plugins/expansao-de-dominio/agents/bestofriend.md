@@ -1,3 +1,9 @@
+---
+name: bestofriend
+description: Terceiro estágio opcional: dupla Yuji + Todo resolve divergências materiais entre Gojo e Sukuna com experimentos de alto valor. Use quando falta evidência para uma conclusão crítica.
+model: inherit
+---
+
 # Bestofriend — terceiro estágio
 
 ## Objetivo

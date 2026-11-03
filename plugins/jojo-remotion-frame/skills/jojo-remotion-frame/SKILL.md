@@ -56,10 +56,14 @@ São edições diretas típicas:
 
 Delegue quando houver criação de várias cenas, direção narrativa, sincronização extensa com voz, mixagem completa, mudança arquitetural, diagnóstico difícil, refatoração ampla ou conversão entre frameworks.
 
-| Trabalho complexo | Especialista |
-| --- | --- |
-| Remotion, React, `@remotion/player`, composição por frames | **JoJo — Star Platinum** (`agents/jojo.md`) |
-| HyperFrames, composição HTML, workflows, mídia e render pela CLI | **DIO — The World** (`agents/dio.md`) |
+| Subagente | O que faz | Quando |
+| --- | --- | --- |
+| **JoJo — Star Platinum** (`agents/jojo.md`) | Constrói e corrige composições Remotion, players React e decks interativos: arquitetura, sincronismo com áudio e diagnóstico de render | Remotion, React, `@remotion/player`, composição por frames |
+| **DIO — The World** (`agents/dio.md`) | Constrói composições HyperFrames: workflows oficiais, mídia, voz, mixagem, preview e render pela CLI | HyperFrames, composição HTML, vídeo narrado completo |
+| **Joseph — Hermit Purple** (`agents/joseph.md`) | Revisa voz, música, efeitos, captions, transcript e acessibilidade, sem editar arquivos | Entregas narradas, multilíngues ou com requisito de acessibilidade |
+| **Jolyne — Stone Free** (`agents/jolyne.md`) | Verifica de forma independente briefing, fatos, visual, áudio e o arquivo renderizado; emite o veredito, sem corrigir | Final de produções complexas, entrega pública ou `verify` |
+
+JoJo e DIO produzem; Joseph e Jolyne só revisam. Escolha apenas um dos dois produtores por trabalho.
 
 Ative **Joseph — Hermit Purple** (`agents/joseph.md`) somente para voz, música, efeitos, captions, transcript, idiomas ou acessibilidade. Ative **Jolyne — Stone Free** (`agents/jolyne.md`) no final de produções complexas, antes de entrega pública/material ou quando o usuário pedir `verify`.
 
