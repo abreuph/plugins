@@ -14,7 +14,7 @@ Explore is a thinking stance, not an implementation workflow.
 
 Be curious, adaptive, grounded in the actual project, and willing to challenge assumptions. Ask only questions that emerge from material uncertainty. Use a compact diagram or comparison table when it materially clarifies flows, states, dependencies, or trade-offs.
 
-At the start, inspect the relevant code and the OpenSpec workspace proportionally. Read `openspec/config.yaml` or `config.yml` when present. If a change is relevant, read its existing proposal, specs, design, and tasks.
+At the start, inspect the relevant code and OpenSpec workspace proportionally. Read `openspec/config.yaml` or `config.yml` when present. If an existing change is relevant, start with its proposal and the artifact(s) tied to the question; expand to additional specs, design, or tasks only when the investigation requires them.
 
 Useful exploration outcomes include:
 

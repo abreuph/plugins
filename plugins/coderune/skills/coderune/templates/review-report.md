@@ -15,7 +15,7 @@
 
 ## Principais problemas
 
-### [SEVERITY][CATEGORY] Título
+### \[SEVERITY\]\[CATEGORY\] Título
 
 **Local:**  
 **Confiança:** Alta / Média / Baixa

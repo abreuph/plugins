@@ -13,8 +13,8 @@
     {
       "name": "coderune",
       "displayName": "CodeRune",
-      "description": "Revisa código, investiga problemas e conduz refatorações e desenvolvimento orientado por OpenSpec.",
-      "version": "1.0.0",
+      "description": "Revisa código, investiga problemas e conduz o ciclo Forge/OpenSpec com especialistas em UI, produto, dados, performance, segurança e validação.",
+      "version": "1.2.0",
       "category": "developer-tools",
       "keywords": ["code-review", "refactoring", "openspec", "development"],
       "dir": "coderune",

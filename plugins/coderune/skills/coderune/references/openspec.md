@@ -13,6 +13,30 @@ CodeRune must be enough by itself. Do not require:
 
 When the OpenSpec CLI is already available, it may be used for an optional compatibility or validation check. Never install it silently and never block Forge merely because it is absent.
 
+## OpenSpec is the source of truth
+
+During Forge, the selected change's artifacts are authoritative for planned behavior and scope. Context summaries, agent notes, and implementation preferences are subordinate to them.
+
+- Sona clarifies product intent and acceptance during planning when needed.
+- Ryze routes and filters OpenSpec context.
+- Ornn implements the active task against its linked requirements and relevant design constraints.
+- Sion validates the implementation against the same requirements, scenarios, `Verify`, and applicable constraints.
+- Viktor independently reviews completion without editing it.
+- Vel'Koz, Lux, Hwei, Sona, Swain, Dr. Mundo, Braum, and Malphite are conditional specialists; their findings may expose a need to revise the plan but may not silently rewrite it.
+- If implementation reveals a planning defect, stop `apply` and use `forge update` before changing intended behavior.
+
+The goal is to reduce repeated context loading, not specification quality. Requirements, scenarios, acceptance criteria, relevant design decisions, security/data constraints, and required validation must never be optimized away.
+
+## Forge agent budget
+
+- `explore`: Ryze + Vel'Koz.
+- `propose`: Ryze by default; add Vel'Koz only for material discovery and add a domain specialist only when the change has that risk. Use Hwei when material UI/UX decisions or states must be specified.
+- `update`: Ryze by default; add only the specialist related to the artifact/risk being revised.
+- `apply`: Ryze → Ornn → Sion by default; add specialists only for concrete independent risks. For UI work, Hwei checks the approved contract before implementation and reviews the rendered result after Ornn. A missing material design decision pauses apply for `forge update`.
+- `review`: Ryze → Sion → Viktor; read-only for application code and planning intent, with only `review.md` allowed as output.
+- `sync`: Ryze performs an idempotent intelligent merge and keeps the change active.
+- `archive`: Ryze enforces completion, review, and sync gates before moving the change.
+
 ## Route the requested action
 
 Read this file first, then read exactly one workflow reference:
@@ -23,6 +47,9 @@ Read this file first, then read exactly one workflow reference:
 | `forge propose` | `openspec-workflows/propose.md` | Create a complete plan: proposal, delta specs, design when useful, and tasks. |
 | `forge update` | `openspec-workflows/update.md` | Revise existing planning artifacts and reconcile contradictions; never edit application code. |
 | `forge apply` | `openspec-workflows/apply.md` | Implement or continue the tasks of an active change. |
+| `forge review` | `openspec-workflows/review.md` | Independently compare requirements, implementation, tests, and evidence. |
+| `forge sync` | `openspec-workflows/sync.md` | Merge delta specs into main specs without archiving. |
+| `forge archive` | `openspec-workflows/archive.md` | Archive a completed, reviewed, and synced change. |
 
 Read `openspec-workflows/artifact-format.md` whenever creating or substantially rewriting an OpenSpec artifact.
 
@@ -36,6 +63,9 @@ When the user writes only `forge`:
 - use `propose` for a sufficiently clear new change;
 - use `update` when new decisions must be incorporated into an existing plan;
 - use `apply` when the user asks to implement an existing planned change;
+- use `review` when implementation needs a readiness verdict;
+- use `sync` after an approved implementation must update main specs;
+- use `archive` only after review and sync are complete.
 
 ## Locate the OpenSpec workspace
 
@@ -75,7 +105,7 @@ The bundled creator supports the default `spec-driven` schema. For an existing c
 
 ## Select an active change
 
-For `update` and `apply`:
+For `update`, `apply`, `review`, `sync`, and `archive`:
 
 1. use the name supplied by the user;
 2. otherwise infer it from the current conversation;
@@ -83,7 +113,6 @@ For `update` and `apply`:
 4. otherwise show the most recently modified active changes and ask the user to choose.
 
 Always announce `Using change: <name>` and explain that another name can be supplied.
-
 
 ## Phase boundaries
 
@@ -106,16 +135,23 @@ STOP — present artifacts and wait
         ↓
 forge apply
         ↓
-CodeRune validation and spec-aware review
+forge review
         ↓
-STOP — present results and wait
+forge sync
+        ↓
+forge archive
+        ↓
+archived change
 ```
+
+Do not collapse these transitions when a later phase requires user authorization. `review` does not edit application code or planning intent and may write only `review.md`; `sync` never archives, and `archive` never bypasses its gates.
 
 ## Frontend, backend, and full-stack work
 
 Discover the affected surfaces rather than assuming every change touches both sides. For cross-layer work, plan and verify:
 
 - user experience, accessibility, UI states, and frontend state;
+- visual hierarchy, responsive behavior, design-system reuse, and rendered evidence;
 - API, event, file, CLI, or SDK contracts;
 - backend domain rules, validation, authorization, and errors;
 - persistence, migrations, transactions, and compatibility;
@@ -130,10 +166,10 @@ Keep one coherent change when the layers deliver one capability. Let contracts a
 
 After `apply` completes or pauses:
 
-1. compare implementation with proposal, specs, design, and tasks;
-2. verify observable behavior, contracts, permissions, data integrity, failure states, and relevant tests;
-3. distinguish implementation defects from stale planning artifacts;
-4. mark material divergence as `SPEC-DEVIATION`;
+1. compare each implemented task with its linked requirements/scenarios, applicable design decisions, and `Verify`;
+2. expand to proposal or additional specs only when needed to verify scope or coherence;
+3. verify observable behavior, contracts, permissions, data integrity, failure states, and relevant tests;
+4. distinguish implementation defects from stale planning artifacts and mark material divergence as `SPEC-DEVIATION`;
 5. do not silently expand tasks or perform high-risk work outside the authorized change.
 
 If implementation exposes a design or scope problem, pause and recommend `forge update`.

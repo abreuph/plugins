@@ -5,7 +5,7 @@
     {
       "name": "coderune",
       "source": "./plugins/coderune",
-      "description": "Revisa código, investiga problemas e conduz refatorações e desenvolvimento orientado por OpenSpec."
+      "description": "Revisa código, investiga problemas e conduz o ciclo Forge/OpenSpec com especialistas em UI, produto, dados, performance, segurança e validação."
     },
     {
       "name": "expansao-de-dominio",

@@ -2,7 +2,7 @@
 
 ## Purpose
 
-Use this guide for general code review and repository-wide analysis.
+Use this guide for general code review and repository-wide analysis. Use `forge review` instead when the verdict must compare a completed OpenSpec change with requirements, tasks, TEST-IDs, and recorded evidence.
 
 ## Review questions
 

@@ -21,6 +21,7 @@ What problem should be solved, for whom, and what outcome is expected?
 - Public contracts (API, events, files, CLI, SDK):
 - Data or migrations:
 - Integrations or infrastructure:
+- UI surfaces or user journeys:
 
 ## Expected behavior
 
@@ -29,6 +30,8 @@ Describe the main user or system flow, including important failure states.
 ## Constraints
 
 List relevant permissions, compatibility requirements, technologies, rollout limits, deadlines, or explicit exclusions.
+
+For UI work, include existing design-system constraints, target platforms/viewports, accessibility needs, and any visual references that should be reused.
 
 ## Acceptance evidence
 

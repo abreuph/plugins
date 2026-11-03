@@ -85,11 +85,15 @@ A CodeRune pode ser usada para:
 - revisão de arquitetura;
 - revisão de segurança;
 - revisão de performance;
-- revisão de testes.
+- revisão de testes;
+- direção e revisão de UI/UX, responsividade e acessibilidade;
 - `forge explore` para investigar uma ideia sem implementar;
 - `forge propose` para criar proposta, specs, design e tarefas;
 - `forge update` para revisar o planejamento;
 - `forge apply` para implementar as tarefas;
+- `forge review` para revisão independente contra spec e evidências;
+- `forge sync` para atualizar as specs principais sem arquivar;
+- `forge archive` para encerrar uma mudança aprovada e sincronizada;
 
 ## Subagentes CodeRune
 
@@ -100,27 +104,41 @@ A CodeRune agora organiza análises e mudanças por um pequeno time de especiali
 | **Ryze** | orquestração, escopo e síntese final |
 | **Vel'Koz** | análise profunda, rastreamento e causa raiz |
 | **Lux** | clareza, naming, documentação, DX e ergonomia |
+| **Hwei** | UI/UX, direção visual, interação, responsividade e acessibilidade |
+| **Sona** | produto, regras, escopo e critérios de aceitação |
+| **Swain** | dados, banco, integridade, queries e migrations |
+| **Dr. Mundo** | performance mensurável, profiling e regressões |
 | **Malphite** | build, infraestrutura, dependências, migrations e estabilidade |
 | **Braum** | segurança, auth, permissões, secrets e trust boundaries |
 | **Ornn** | implementação, refatoração e `forge apply` |
 | **Sion** | testes, regressão, edge cases e resiliência |
+| **Viktor** | revisão independente e veredito de prontidão |
 
-A CodeRune **não chama todos por padrão**. O Ryze seleciona o menor conjunto que ajude a resolver o problema. Se o ambiente não suportar subagentes reais, os mesmos papéis são executados como passes internos.
+A CodeRune **não chama todos por padrão**. No Forge, o OpenSpec é a fonte de verdade e Ryze funciona como roteador de contexto. O fluxo padrão de implementação é **Ryze → Ornn → Sion**; especialistas entram somente quando existe um motivo técnico claro. Viktor permanece independente da implementação. `--with <slug>` aceita `velkoz`, `lux`, `hwei`, `sona`, `swain`, `dr-mundo`, `malphite` ou `braum`; isso não remove agentes obrigatórios nem amplia a fase.
 
 Exemplos:
 
 ```text
+forge explore       → Ryze → Vel'Koz
+forge propose       → Ryze (+ especialista quando necessário)
+forge update        → Ryze (+ especialista diretamente relacionado)
+forge apply comum   → Ryze → Ornn → Sion
+forge apply UI      → Ryze → Hwei (preflight) → Ornn → Hwei (render) → Sion
+forge review        → Ryze → Sion → Viktor
+forge sync          → Ryze
+forge archive       → Ryze (após review + sync)
 bug complexo        → Ryze → Vel'Koz → Ornn → Sion
 mudança de auth     → Ryze → Braum → Ornn → Sion
-melhoria de DX      → Ryze → Lux → Ornn
 migration/deploy    → Ryze → Malphite → Ornn → Sion
+mudança de dados    → Ryze → Swain → Ornn → Sion
+meta de performance → Ryze → Dr. Mundo → Ornn → Sion
 ```
 
 Os contratos detalhados estão em `agents/`.
 
 ## Forge e OpenSpec
 
-A CodeRune inclui dentro da própria pasta os fluxos OpenSpec principais para explorar, propor, atualizar e aplicar mudanças.
+A CodeRune inclui dentro da própria pasta o ciclo `explore → propose → update → apply → review → sync → archive`.
 
 Não é necessário instalar plugin, skills `openspec-*`, CLI OpenSpec, Node.js ou qualquer dependência adicional. Se o CLI já existir no projeto, ele pode ser usado apenas como validação opcional.
 
@@ -134,14 +152,18 @@ Depois disso, a skill pode ser chamada, por exemplo, com:
 
 ```text
 $coderune forge propose criar autenticação com JWT
+$coderune forge propose otimizar busca --with dr-mundo
 $coderune forge apply criar-autenticacao-com-jwt
+$coderune forge review criar-autenticacao-com-jwt
+$coderune forge sync criar-autenticacao-com-jwt
+$coderune forge archive criar-autenticacao-com-jwt
 ```
 
 Refatorações pequenas e revisões continuam funcionando sem acionar Forge.
 
 ### Diretrizes operacionais no Forge
 
-A CodeRune inclui `references/engineering-guidelines.md`, derivado das diretrizes operacionais de desenvolvimento. Durante `forge propose`, cada task recebe apenas as restrições de engenharia relevantes e uma forma concreta de validação. O documento completo não é copiado para cada task, evitando duplicação de contexto e consumo desnecessário de tokens. Durante `forge apply`, Ornn usa esse contexto compacto e Sion valida contra os requisitos, os critérios de verificação e a definição de pronto aplicável.
+A CodeRune classifica o risco e mantém a cadeia `Requirement → AC-NNN → Task → TEST-ID → Evidence`. Evidências ficam resumidas nas próprias tasks; `evidence.md` é opcional para mudanças medium/high/critical quando o volume justificar. Isso preserva auditabilidade sem carregar logs ou contexto repetido. Durante `forge apply`, Ryze cria um **Context Pack** curto; Ornn implementa, especialistas revisam seu domínio e Sion registra resultados reais. `forge review` entrega a Viktor um pacote separado para o veredito independente.
 
 ## Estrutura
 
@@ -154,28 +176,42 @@ coderune/
 │   ├── ryze.md
 │   ├── velkoz.md
 │   ├── lux.md
+│   ├── hwei.md
+│   ├── sona.md
+│   ├── swain.md
+│   ├── dr-mundo.md
 │   ├── malphite.md
 │   ├── braum.md
 │   ├── ornn.md
-│   └── sion.md
+│   ├── sion.md
+│   └── viktor.md
 ├── references/
 │   ├── architecture.md
 │   ├── engineering-references.md
 │   ├── engineering-guidelines.md
 │   ├── naming-clean-code.md
 │   ├── openspec.md
+│   ├── product-spec.md
+│   ├── database.md
+│   ├── performance.md
+│   ├── traceability.md
 │   ├── openspec-workflows/
 │   │   ├── apply.md
 │   │   ├── artifact-format.md
 │   │   ├── explore.md
 │   │   ├── propose.md
+│   │   ├── review.md
+│   │   ├── sync.md
+│   │   ├── archive.md
 │   │   └── update.md
 │   ├── refactoring.md
 │   ├── review.md
 │   ├── security.md
-│   └── testing.md
+│   ├── testing.md
+│   └── ui-ux.md
 └── templates/
     ├── forge-request.md
+    ├── evidence-summary.md
     ├── refactor-plan.md
     └── review-report.md
 ```

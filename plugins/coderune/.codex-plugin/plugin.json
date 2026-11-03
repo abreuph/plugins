@@ -1,7 +1,7 @@
 {
   "name": "coderune",
-  "version": "1.1.0",
-  "description": "Revisa código, investiga problemas e conduz refatorações e desenvolvimento orientado por OpenSpec, com subagentes especializados e comandos $coderune.",
+  "version": "1.2.0",
+  "description": "Revisa código, investiga problemas e conduz o ciclo Forge/OpenSpec com especialistas em UI, produto, dados, performance, segurança e validação.",
   "author": {
     "name": "Pedro Henrique Abreu da Silva",
     "url": "https://github.com/abreuph"
@@ -17,8 +17,8 @@
   "skills": "./skills/",
   "interface": {
     "displayName": "CodeRune",
-    "shortDescription": "Revisão, refatoração e desenvolvimento com OpenSpec.",
-    "longDescription": "Analisa código e mudanças, investiga problemas e conduz refatorações seguras ou fluxos de desenvolvimento orientados por OpenSpec.",
+    "shortDescription": "Revisão e ciclo Forge/OpenSpec com especialistas.",
+    "longDescription": "Analisa código e mudanças, conduz refatorações seguras e executa o ciclo Forge/OpenSpec com agentes especializados e evidência rastreável.",
     "developerName": "Pedro Henrique Abreu da Silva",
     "category": "Developer Tools",
     "capabilities": [

@@ -1,6 +1,6 @@
 ---
 name: coderune
-description: Revisar código e mudanças, investigar problemas, planejar ou executar refatorações seguras e orquestrar desenvolvimento orientado por OpenSpec com subagentes especializados para frontend, backend, infraestrutura e mudanças full-stack.
+description: Revisar código e mudanças, investigar problemas, planejar ou executar refatorações seguras e orquestrar desenvolvimento orientado por OpenSpec com subagentes especializados para UI/UX, frontend, backend, infraestrutura e mudanças full-stack.
 ---
 
 # CodeRune
@@ -68,23 +68,6 @@ Para tarefas pequenas, mantenha a descoberta pequena. Para mudanças cross-modul
 
 Nunca invente tecnologia, versão, comando ou resultado de validação.
 
-
-## Comandos conversacionais
-
-Aceite os comandos abaixo como atalhos explícitos de roteamento:
-
-```text
-$coderune help
-$coderune review <alvo>
-$coderune refactor <alvo>
-$coderune forge explore <ideia ou problema>
-$coderune forge propose <mudança>
-$coderune forge update <mudança e nova decisão>
-$coderune forge apply <mudança existente>
-```
-
-`help` mostra os modos disponíveis. `review` e `refactor` selecionam os modos homônimos; os comandos `forge` respeitam integralmente os limites de fase descritos abaixo.
-
 ## Modos principais
 
 ### Review
@@ -99,6 +82,7 @@ Roteamento comum:
 - arquitetura → `references/architecture.md`;
 - segurança → `references/security.md`;
 - testes → `references/testing.md`;
+- UI/UX, design visual, interação ou acessibilidade → `references/ui-ux.md`;
 - naming / legibilidade → `references/naming-clean-code.md`.
 
 Priorize: corretude, segurança, integridade de dados, regras de negócio, concorrência, contratos, arquitetura, performance, testes, manutenção, legibilidade e estilo — nessa ordem aproximada de risco.
@@ -126,6 +110,9 @@ $coderune forge explore <idea ou problema>
 $coderune forge propose <mudança a planejar>
 $coderune forge update <mudança e nova decisão>
 $coderune forge apply <mudança existente>
+$coderune forge review <mudança implementada>
+$coderune forge sync <mudança validada>
+$coderune forge archive <mudança concluída>
 ```
 
 Leia `references/openspec.md` e **somente o workflow selecionado** em `references/openspec-workflows/`.
@@ -136,8 +123,17 @@ Roteamento:
 - `propose` → criar ou completar planejamento OpenSpec;
 - `update` → revisar artefatos existentes sem editar código da aplicação;
 - `apply` → implementar uma mudança planejada.
+- `review` → executar revisão independente e spec-aware, sem editar;
+- `sync` → mesclar delta specs nas specs principais, sem arquivar;
+- `archive` → arquivar somente uma mudança concluída, revisada e sincronizada.
 
-Se o usuário disser apenas `forge`, escolha a menor próxima ação coerente. Use `explore` para incerteza material, `propose` para uma mudança nova já clara, `update` quando uma decisão nova altera um plano existente e `apply` quando o usuário quer implementar um plano existente.
+Se o usuário disser apenas `forge`, escolha a menor próxima ação coerente. Use `explore` para incerteza material, `propose` para uma mudança nova já clara, `update` quando uma decisão nova altera um plano existente, `apply` para implementar, `review` para decidir prontidão, `sync` para atualizar as specs principais e `archive` para encerrar o ciclo.
+
+### OpenSpec Authority
+
+No Forge, **OpenSpec é a fonte de verdade**. Sona ajuda a tornar intenção e aceitação explícitas; Ryze filtra contexto; Ornn implementa o requisito/task aprovado; Sion valida; Viktor revisa independentemente. Especialistas podem apontar riscos, mas não alterar silenciosamente escopo ou comportamento. Se o plano precisar mudar, interrompa `apply` e use `forge update`.
+
+Otimize releituras e contexto irrelevante — nunca requisitos, critérios de aceitação ou decisões relevantes.
 
 ### Limites de fase
 
@@ -145,7 +141,16 @@ Se o usuário disser apenas `forge`, escolha a menor próxima ação coerente. U
 - `propose` cria planejamento e para;
 - `update` altera apenas artefatos de planejamento;
 - `apply` implementa apenas a mudança selecionada;
+- `review` é somente leitura para código/planejamento, não corrige o que julga e pode gravar apenas seu `review.md` de veredito;
+- `sync` altera apenas specs principais e mantém a mudança ativa;
+- `archive` apenas move uma mudança que passou pelos gates;
 - não passe de planejamento para implementação no mesmo fluxo quando isso exigir nova autorização do usuário.
+
+### Risco, rastreabilidade e evidência
+
+Leia `references/traceability.md` ao criar, aplicar, revisar, sincronizar ou arquivar uma mudança. Classifique o risco como `low`, `medium`, `high` ou `critical` e mantenha a cadeia mínima `Requirement → AC-NNN → Task → TEST-ID → Evidence`.
+
+Registre evidência compacta em `tasks.md` com `PASS`, `FAIL`, `NOT RUN` ou `BLOCKED`. Use `evidence.md` somente quando evidências de mudanças medium/high/critical deixarem as tasks ruidosas; nunca cole logs extensos nem duplique o mesmo registro.
 
 ### Engineering Guidelines no Forge
 
@@ -158,6 +163,8 @@ Use `references/engineering-guidelines.md` de forma seletiva:
 
 Nunca copie o documento completo para cada task.
 
+Para mudanças com interface visual, leia também `references/ui-ux.md`. Em `propose/update`, registre constraints locais em `Engineering`/`Verify` para componentes pequenos ou um contrato em `design.md` quando a decisão visual for material. Em `apply`, use somente o contrato aprovado no Context Pack e exija evidência renderizada quando o ambiente permitir. Ausência de decisão material exige `forge update`; ausência de browser ou dispositivo deve ser reportada como UI não verificada, nunca convertida em aprovação por inspeção de código.
+
 ## Rune Warriors
 
 **Ryze** é o orquestrador. Os demais são especialistas. Os nomes são identidades de roteamento, não licença para role-play que reduza a qualidade técnica.
@@ -167,49 +174,48 @@ Nunca copie o documento completo para cada task.
 | **Ryze** | escopo, roteamento e síntese | toda requisição CodeRune |
 | **Vel'Koz** | análise profunda e causa raiz | comportamento, impacto ou causa estão incertos |
 | **Lux** | clareza, DX, naming e documentação | entendimento e ergonomia são parte central |
+| **Hwei** | UI/UX, direção visual, interação e acessibilidade | telas, componentes ou fluxos visuais são afetados |
+| **Sona** | produto, regras e especificação | intenção, escopo ou aceitação precisam ficar testáveis |
+| **Swain** | dados e banco | schema, query, transação, integridade ou migração são afetados |
+| **Dr. Mundo** | performance mensurável | latência, throughput, memória, bundle ou recursos importam |
 | **Malphite** | infraestrutura e estabilidade operacional | build, CI/CD, containers, deps, migrations, deploy |
 | **Braum** | segurança e trust boundaries | auth, permissões, secrets, input não confiável, dados sensíveis |
 | **Ornn** | implementação e refactoring | código precisa ser alterado |
 | **Sion** | testes, regressão e resiliência | comportamento precisa ser provado ou quebrado com segurança |
+| **Viktor** | revisão independente spec-aware | prontidão final precisa de um veredito separado |
 
 ### Regras de orquestração
 
-1. Ryze define escopo, seleciona especialistas e consolida o resultado.
-2. Nunca invoque todos por padrão.
-3. Antes de delegar, leia apenas o arquivo do agente selecionado em `agents/`.
-4. Dê a cada agente uma pergunta, escopo e saída esperada claros.
-5. Especialistas não redefinem os requisitos do usuário.
-6. Ornn normalmente entrega mudanças relevantes para Sion validar.
-7. Malphite é condicional, não um gate final genérico.
-8. Se o ambiente não suportar subagentes reais, execute os mesmos papéis como passes internos.
+1. Ryze define escopo, contexto e agentes; especialistas não redefinem requisitos nem OpenSpec.
+2. Leia somente o arquivo do agente selecionado e dê a ele objetivo/escopo claros.
+3. Ornn entrega mudanças relevantes para Sion validar.
+4. Em mudanças de UI, Hwei define ou revisa o contrato durante `propose/update`; em `apply`, faz preflight do contrato aprovado e revisa o resultado renderizado depois de Ornn. Decisão material ausente pausa o fluxo para `forge update`; Sion continua responsável pela validação funcional e regressão.
+5. Viktor não implementa nem corrige o trabalho que revisa.
+6. `--with <slug>` pode solicitar um especialista condicional: `velkoz`, `lux`, `hwei`, `sona`, `swain`, `dr-mundo`, `malphite` ou `braum`. O slug segue o nome do arquivo em `agents/`; a solicitação não cria novo comando, não remove agentes obrigatórios, não torna o especialista compatível com uma fase inadequada e não amplia autorização.
+7. Se subagentes reais não existirem, execute os mesmos papéis como passes internos separados.
 
-Exemplos:
+### Agent Budget
+
+Use o menor time possível:
 
 ```text
-Bug complexo        → Ryze → Vel'Koz → Ornn → Sion
-Mudança de auth     → Ryze → Braum → Ornn → Sion
-Melhoria de DX      → Ryze → Lux → Ornn
-Migration/deploy    → Ryze → Malphite → Ornn → Sion
-Forge explore       → Ryze → Vel'Koz
-Forge propose       → Ryze → Vel'Koz + especialista necessário
-Forge update        → Ryze + especialista relacionado ao artefato alterado
-Forge apply         → Ryze → Ornn → Sion + especialista de risco quando necessário
+forge explore  → Ryze → Vel'Koz
+forge propose  → Ryze (+ descoberta/especialista somente se necessário)
+forge update   → Ryze (+ especialista diretamente relacionado)
+forge apply    → Ryze → Ornn → Sion
+forge apply UI → Ryze → Hwei (preflight) → Ornn → Hwei (render) → Sion
+forge review   → Ryze → Sion (evidência) → Viktor
+forge sync     → Ryze
+forge archive  → Ryze (após review + sync)
 ```
+
+Adicione Vel'Koz só para causa/impacto incerto; Sona para produto/spec; Lux para clareza e DX; Hwei para UI/UX; Swain para dados/banco; Dr. Mundo para performance; Braum para segurança; Malphite para infra/runtime. Não use especialista apenas para repetir análise já estabelecida no OpenSpec.
 
 ## Context Pack
 
-Para implementação, prefira um pacote pequeno com:
+Em `forge apply`, Ryze deriva da task um pacote curto com: risco, requisito/cenários, `AC-NNN`, `TEST-ID`, constraints, arquivos/contratos relevantes, decisões de design, contrato de UI aplicável, `Verify`, destino da evidência e bloqueios. Ornn implementa esse pacote; especialistas recebem somente o recorte relevante e Sion recebe o mesmo alvo + resultado/diff para validar.
 
-```text
-Goal
-Relevant requirements
-Applicable constraints
-Relevant files/contracts
-Technical decisions that actually matter
-Validation / Verify
-```
-
-Não force Ornn a reler proposal, design, todas as specs e toda a política quando a task já possui contexto suficiente. Expanda apenas quando uma decisão depender disso.
+O Context Pack é apenas uma visão filtrada. Se houver conflito, o OpenSpec original vence. Expanda contexto somente quando uma decisão ou risco exigir.
 
 ## Regras críticas de edição
 
@@ -240,6 +246,7 @@ Pode incluir, conforme aplicável:
 - contratos;
 - migrations;
 - acessibilidade;
+- revisão renderizada nos viewports e estados previstos para mudanças de UI;
 - segurança;
 - cenários de falha e resiliência.
 
@@ -277,6 +284,11 @@ Carregue apenas quando necessário:
 - `references/architecture.md`
 - `references/security.md`
 - `references/testing.md`
+- `references/ui-ux.md`
+- `references/product-spec.md`
+- `references/database.md`
+- `references/performance.md`
+- `references/traceability.md`
 - `references/naming-clean-code.md`
 - `references/engineering-guidelines.md`
 - `references/engineering-references.md`
@@ -285,4 +297,7 @@ Carregue apenas quando necessário:
 - `references/openspec-workflows/propose.md`
 - `references/openspec-workflows/update.md`
 - `references/openspec-workflows/apply.md`
+- `references/openspec-workflows/review.md`
+- `references/openspec-workflows/sync.md`
+- `references/openspec-workflows/archive.md`
 - `references/openspec-workflows/artifact-format.md`

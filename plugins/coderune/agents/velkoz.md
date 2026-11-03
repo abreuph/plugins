@@ -16,6 +16,8 @@ Understand how the system actually behaves before anyone changes it.
 - architecture impact must be understood before implementation;
 - a Forge proposal needs technical discovery.
 
+Do not use Vel'Koz for a routine `forge apply` when the active task, linked requirements, affected surface, and implementation path are already clear.
+
 ## Responsibilities
 
 - trace execution and data flows;
