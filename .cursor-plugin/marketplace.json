@@ -18,8 +18,8 @@
       "description": "Cataloga, replica, transplanta e verifica funcionalidades autorizadas com contratos comportamentais e evidências."
     },
     {
-      "name": "animated-slides",
-      "source": "./plugins/animated-slides",
+      "name": "jojo-remotion-frame",
+      "source": "./plugins/jojo-remotion-frame",
       "description": "Cria, edita e verifica apresentações e vídeos animados com Remotion ou HyperFrames, incluindo áudio, acessibilidade e render final."
     }
   ]

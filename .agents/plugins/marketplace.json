@@ -41,10 +41,10 @@
       "category": "Productivity"
     },
     {
-      "name": "animated-slides",
+      "name": "jojo-remotion-frame",
       "source": {
         "source": "local",
-        "path": "./plugins/animated-slides"
+        "path": "./plugins/jojo-remotion-frame"
       },
       "policy": {
         "installation": "AVAILABLE",

@@ -8,7 +8,7 @@ compatíveis com diferentes plataformas.
 
 | Plugin | Descrição | Versão |
 | --- | --- | --- |
-| [JoJoRemotion](plugins/animated-slides) | Produção audiovisual com áudio, acessibilidade e verificação independente. | `0.5.0` |
+| [Jojo Remotion Frame](plugins/jojo-remotion-frame) | Produção audiovisual com áudio, acessibilidade e verificação independente. | `0.5.1` |
 | [CodeRune](plugins/coderune) | Revisão, refatoração e ciclo Forge/OpenSpec com especialistas. | `1.3.0` |
 | [Expansão de Domínio](plugins/expansao-de-dominio) | Análise multidomínio com impacto e verificação independente. | `1.2.0` |
 | [Sharingan](plugins/sharingan) | Transplante funcional com contratos e equivalência verificada. | `1.3.0` |
@@ -62,7 +62,7 @@ Depois de clonar o repositório, adicione a raiz como marketplace local e instal
 
 ```bash
 codex plugin marketplace add "$PWD"
-codex plugin add animated-slides@personal
+codex plugin add jojo-remotion-frame@personal
 codex plugin add coderune@personal
 codex plugin add expansao-de-dominio@personal
 codex plugin add sharingan@personal

@@ -1,12 +1,12 @@
 {
-  "name": "animated-slides",
+  "name": "jojo-remotion-frame",
   "description": "Cria, edita e verifica apresentações e vídeos animados com Remotion ou HyperFrames, incluindo áudio, acessibilidade e render final.",
-  "version": "0.5.0",
+  "version": "0.5.1",
   "author": {
     "name": "Pedro Henrique Abreu da Silva",
     "url": "https://github.com/abreuph"
   },
-  "homepage": "https://github.com/abreuph/plugins/tree/main/plugins/animated-slides",
+  "homepage": "https://github.com/abreuph/plugins/tree/main/plugins/jojo-remotion-frame",
   "repository": "https://github.com/abreuph/plugins",
   "keywords": [
     "animated-slides",
@@ -18,7 +18,7 @@
   ],
   "skills": "./skills/",
   "interface": {
-    "displayName": "JoJoRemotion",
+    "displayName": "Jojo Remotion Frame",
     "shortDescription": "Produção audiovisual com verificação independente.",
     "longDescription": "Cria e edita apresentações e vídeos animados completos com JoJo no Remotion ou DIO no HyperFrames, revisão de áudio e acessibilidade por Joseph e verificação final independente por Jolyne.",
     "developerName": "Pedro Henrique Abreu da Silva",

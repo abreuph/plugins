@@ -1,10 +1,10 @@
 {
-  "name": "animated-slides",
-  "displayName": "JoJoRemotion",
+  "name": "jojo-remotion-frame",
+  "displayName": "Jojo Remotion Frame",
   "description": "Cria, edita e verifica apresentações e vídeos animados com Remotion ou HyperFrames, incluindo áudio, acessibilidade e render final.",
-  "version": "0.5.0",
+  "version": "0.5.1",
   "repository": "https://github.com/abreuph/plugins",
-  "homepage": "https://github.com/abreuph/plugins/tree/main/plugins/animated-slides",
+  "homepage": "https://github.com/abreuph/plugins/tree/main/plugins/jojo-remotion-frame",
   "keywords": [
     "animated-slides",
     "remotion",

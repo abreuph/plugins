@@ -1,7 +1,7 @@
 {
-  "name": "animated-slides",
+  "name": "jojo-remotion-frame",
   "description": "Cria, edita e verifica apresentações e vídeos animados com Remotion ou HyperFrames, incluindo áudio, acessibilidade e render final.",
-  "version": "0.5.0",
+  "version": "0.5.1",
   "author": {
     "name": "Pedro Henrique Abreu da Silva",
     "url": "https://github.com/abreuph"

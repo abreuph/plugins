@@ -1,4 +1,4 @@
-# JoJoRemotion
+# Jojo Remotion Frame
 
 Cria e edita apresentações e vídeos animados com Remotion ou HyperFrames, incluindo roteiro, storyboard, voz, áudio, captions, preview, render e verificação final.
 
