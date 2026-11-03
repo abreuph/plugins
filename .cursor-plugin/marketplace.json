@@ -15,7 +15,7 @@
     {
       "name": "sharingan",
       "source": "./plugins/sharingan",
-      "description": "Cataloga, replica e transplanta funcionalidades de projetos autorizados com validações de segurança."
+      "description": "Cataloga, replica, transplanta e verifica funcionalidades autorizadas com contratos comportamentais e evidências."
     },
     {
       "name": "animated-slides",

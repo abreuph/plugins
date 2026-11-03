@@ -1,6 +1,6 @@
 ---
 name: sharingan-help
-description: Mostra a ajuda do Sharingan ou executa um comando $sharingan (list, inspect, mirror, integrate, brand, validate, audit).
+description: Mostra a ajuda do Sharingan ou executa um comando $sharingan (list, inspect, mirror, integrate, brand, validate, audit, verify).
 ---
 
 Aplique a skill `sharingan`. Este slash command chama-se `sharingan-help`; a skill orquestradora chama-se `sharingan`. Nao misture os dois nomes.

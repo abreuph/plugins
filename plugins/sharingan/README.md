@@ -1,6 +1,6 @@
 # Sharingan
 
-Cataloga, replica e transplanta funcionalidades de um projeto autorizado. O icone do plugin e o olho do Sharingan.
+Cataloga, replica, transplanta e verifica funcionalidades de um projeto autorizado. O icone do plugin e o olho do Sharingan.
 
 Nao use para copiar software sem permissao ou contornar licencas.
 
@@ -14,6 +14,7 @@ Slash commands e skills tem nomes diferentes de proposito: agentes se perdem qua
 - `sharingan-transplant` — compare, planeje e integre na stack do destino
 - `sharingan-brand` — identidade, marca e identificadores
 - `sharingan-validate` — testes, auditoria e qualidade
+- `sharingan-equivalence` — equivalencia funcional baseada em evidencias
 
 ## Mangekyo Sharingan
 
@@ -27,10 +28,12 @@ Os subagentes formam juntos o **Mangekyo Sharingan**: cada olho observa uma part
 - `obito` — mapeia identidade
 - `itachi` — audita licencas e segredos
 - `danzo` — executa o espelho ou o transplante
+- `shisui` — verifica equivalencia funcional independentemente
+- `tobi` — revisa UI, design system e acessibilidade quando aplicavel
 
 ## Comandos conversacionais
 
-`$sharingan help`, `list`, `inspect`, `compare`, `plan`, `integrate`, `mirror`, `brand`, `validate`, `audit`.
+`$sharingan help`, `list`, `inspect`, `compare`, `plan`, `integrate`, `mirror`, `brand`, `validate`, `audit`, `verify`.
 
 ## Slash commands
 
@@ -48,3 +51,4 @@ No Cursor e no Claude, os slash commands equivalentes nao reutilizam o nome das 
 | `/sharingan-rebrand` | `brand` | `sharingan-brand` |
 | `/sharingan-check` | `validate` | `sharingan-validate` |
 | `/sharingan-audit` | `audit` | `sharingan-validate` |
+| `/sharingan-verify` | `verify` | `sharingan-equivalence` |

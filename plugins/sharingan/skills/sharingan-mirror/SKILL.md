@@ -30,6 +30,8 @@ Para origem Git remota, clone em uma area temporaria e use o commit ou ref solic
 
 Crie o destino apenas depois de confirmar que ele nao sobrescrevera trabalho existente. Copie codigo-fonte, testes, configuracoes, scripts, assets e documentacao necessarios. Preserve dotfiles, permissoes executaveis e links simbolicos quando a plataforma permitir.
 
+Antes de preservar um link simbolico, resolva seu alvo e confirme que ele permanece dentro da origem autorizada. Links quebrados ou que escapem do escopo devem ser relatados, nao seguidos ou copiados automaticamente.
+
 Inicialize um novo repositorio Git somente se o usuario pedir ou se isso fizer parte explicita da entrega. Nunca mantenha o remoto `origin` do projeto copiado como destino de publicacao da nova variante.
 
 `--dry-run` produz apenas o plano de copia, sem criar pastas nem gravar arquivos.

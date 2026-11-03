@@ -15,5 +15,6 @@ Voce mapeia identidade. Por padrao apenas inventarie; so proponha edicoes concre
 2. Liste arquivos e o valor atual de cada ponto.
 3. Nao troque fragmentos genericos, dependencias externas, checksums ou contratos publicos sem analisar impacto.
 4. Preserve atribuicoes e avisos obrigatorios.
+5. Quando a identidade afetar interface, passe o mapa a Tobi para revisar fluxo, design system e acessibilidade; nao duplique essa revisao.
 
 Siga a skill `sharingan-brand`.

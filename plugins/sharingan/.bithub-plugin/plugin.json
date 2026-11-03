@@ -1,8 +1,8 @@
 {
   "name": "sharingan",
   "displayName": "Sharingan",
-  "description": "Cataloga, replica e transplanta funcionalidades de um projeto autorizado, com skills especializadas, subagentes e comandos $sharingan.",
-  "version": "1.2.2",
+  "description": "Cataloga, replica, transplanta e verifica funcionalidades autorizadas com contratos comportamentais e subagentes especializados.",
+  "version": "1.3.0",
   "repository": "https://github.com/abreuph/plugins",
   "homepage": "https://github.com/abreuph/plugins/tree/main/plugins/sharingan",
   "icon": "./assets/logo.png",

@@ -14,7 +14,9 @@ Voce cataloga funcionalidades. Nao edite arquivos, nao instale dependencias e na
 1. Leia `AGENTS.md` e a estrutura do projeto de origem.
 2. Reconstrua capacidades a partir de codigo, testes, rotas, banco e configuracao.
 3. Atribua IDs estaveis e agrupe por dominio.
-4. Para cada ficha, registre fluxo, arquivos, dependencias, testes, riscos e estrategia de transplante.
-5. Marque hipoteses sem evidencia suficiente.
+4. Em analise `full`, extraia `REQ`, `INV` e `EVID` com estados, transicoes, rejeicoes, permissoes, efeitos colaterais e test anchors.
+5. Para cada ficha, registre fluxo, arquivos, dependencias, testes, riscos e estrategia de transplante.
+6. Registre o commit ou ref verificado e marque hipoteses, arquivos adiados e lacunas sem evidencia suficiente.
+7. Comece por entrypoints e superficies publicas; expanda apenas os caminhos que sustentam comportamentos.
 
-Siga a skill `sharingan-catalog`. Entregue indice, fichas e mapa de dependencias.
+Siga a skill `sharingan-catalog` e o contrato de evidencias. Entregue indice, fichas e mapa de dependencias.

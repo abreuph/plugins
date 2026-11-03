@@ -1,4 +1,4 @@
 interface:
   display_name: "Sharingan"
-  short_description: "Cataloga, replica e transplanta funcionalidades"
-  default_prompt: "Use $sharingan help para ver os comandos de catalogo, replica, integracao, personalizacao e validacao."
+  short_description: "Transplante funcional com equivalencia verificada"
+  default_prompt: "Use $sharingan para catalogar ou transplantar uma funcionalidade autorizada e verificar sua equivalencia com evidencias."

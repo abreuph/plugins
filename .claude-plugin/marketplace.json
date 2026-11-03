@@ -52,8 +52,8 @@
     {
       "name": "sharingan",
       "source": "./plugins/sharingan",
-      "description": "Cataloga, replica e transplanta funcionalidades de projetos autorizados com validações de segurança.",
-      "version": "1.2.2",
+      "description": "Cataloga, replica, transplanta e verifica funcionalidades autorizadas com contratos comportamentais e evidências.",
+      "version": "1.3.0",
       "author": {
         "name": "Carsio e Pedro Henrique",
         "url": "https://github.com/abreuph/plugins"

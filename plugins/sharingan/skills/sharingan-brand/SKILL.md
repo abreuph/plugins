@@ -9,6 +9,8 @@ Monte um mapa da identidade antiga para a nova antes de substituir. Delegue o in
 
 Preserve atribuicoes, avisos de copyright e termos obrigatorios. Aplique a regra `sharingan-safety` ao editar manifests, instaladores e arquivos de configuracao.
 
+Quando a personalizacao alterar interface ou fluxo, ative `tobi` para revisar o design system do destino, estados responsivos e acessibilidade. Obito continua responsavel pelo mapa de identidade; Tobi nao redefine a marca.
+
 ## Mapa de identidade
 
 Considere separadamente:

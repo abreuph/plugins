@@ -5,4 +5,4 @@ description: Explica uma funcionalidade ponta a ponta, incluindo fluxo, arquivos
 
 Aplique as skills `sharingan` e `sharingan-catalog`. Este slash command chama-se `sharingan-inspect`; nao existe skill com esse nome.
 
-Interprete os argumentos como `$sharingan inspect $ARGUMENTS`. Use o subagente `kakashi` se o catalogo ainda nao existir. Nao altere codigo.
+Interprete os argumentos como `$sharingan inspect $ARGUMENTS`. Use `kakashi` para produzir `REQ/INV/EVID` quando a profundidade for `full`; ative `tobi` somente se houver UI no escopo. Nao altere codigo.

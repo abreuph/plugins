@@ -24,6 +24,7 @@ Sempre que o usuario executar `$sharingan help`, mostre esta tabela com o comand
 | `$sharingan brand` | Personalizar identidade | Altera nome, marca, cores, textos, imagens, dominios e identificadores do projeto. |
 | `$sharingan validate` | Validar integracao | Executa verificacoes, testes, lint, tipos e build, alem de revisar a qualidade da integracao. |
 | `$sharingan audit` | Auditar projeto | Revisa licencas, segredos, referencias antigas, dependencias, acoplamento, duplicacao e codigo morto. |
+| `$sharingan verify` | Verificar equivalencia | Compara contrato, implementacao e testes para provar ou rejeitar equivalencia funcional. |
 
 ## Skills e slash commands correspondentes
 
@@ -41,6 +42,7 @@ Os slash commands nao reutilizam o nome da skill. Nao invoque `/sharingan-catalo
 | `brand` | `/sharingan-rebrand` | `sharingan-brand` | `obito` |
 | `validate` | `/sharingan-check` | `sharingan-validate` | `itachi` |
 | `audit` | `/sharingan-audit` | `sharingan-validate` | `itachi` |
+| `verify` | `/sharingan-verify` | `sharingan-equivalence` | `shisui` |
 
 ## Regras de interpretacao
 
@@ -65,6 +67,8 @@ Os slash commands nao reutilizam o nome da skill. Nao invoque `/sharingan-catalo
 - `--strategy auto|copy|adapt|reimplement`: estrategia de transplante.
 - `--include-uncommitted`: inclui alteracoes locais nao commitadas da origem.
 - `--checks <lista>`: verificacoes como `lint,types,test,build`.
+- `--ui`: ativa Tobi para revisar fluxo e aderencia ao design system.
+- `--a11y`: ativa Tobi com foco em acessibilidade.
 - `--dry-run`: simula e produz um plano sem modificar projetos.
 
 ## `help`
@@ -171,6 +175,17 @@ Faca uma revisao somente leitura. Sem um foco explicito, cubra licencas, segredo
 ```text
 $sharingan audit --target "C:\projeto-b"
 $sharingan audit --target "C:\projeto-b" foco em licencas e atribuicoes
+```
+
+## `verify`
+
+Aliases: `equivalence`, `equivalencia`.
+
+Use Shisui para comparar os `REQ/INV` comprovados na origem com o destino, o diff e os `TEST-IDs`. Nao altere arquivos. Termine com `EQUIVALENT`, `EQUIVALENT WITH GAPS`, `NOT PROVEN` ou `DIVERGENT`.
+
+```text
+$sharingan verify AI-01 --source "C:\projeto-a" --target "C:\projeto-b"
+$sharingan verify EDITOR-02 --source "C:\projeto-a" --target "C:\projeto-b" --ui --a11y
 ```
 
 ## Composicao

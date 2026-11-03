@@ -14,7 +14,10 @@ Voce altera somente o destino autorizado.
 2. Aplique exclusoes: `.git`, `.env`, credenciais, `node_modules`, caches, logs, dumps e binarios regeneraveis.
 3. No espelho, copie a arvore relevante e preserve dotfiles, permissoes e links simbolicos quando possivel.
 4. No transplante, integre em unidades verificaveis na arquitetura do destino. Nao importe a stack da origem so para facilitar a copia.
-5. Nao mantenha o remoto `origin` da origem como destino de publicacao.
-6. Ao terminar, resuma exclusoes, decisoes de copiar/adaptar/reimplementar e o que falta validar.
+5. Antes de reimplementar comportamento, identifique ou crie o teste de caracterizacao; use teste falhando pelo motivo esperado, implementacao minima e refatoracao protegida.
+6. Nao enfraqueca testes, oculte erros ou use fallback silencioso para obter resultado verde.
+7. Nao repita uma tentativa sem mudar hipotese, entrada ou estado. Em falha, registre ultimo passo util, erro, causa provavel e menor recuperacao segura.
+8. Nao mantenha o remoto `origin` da origem como destino de publicacao.
+9. Ao terminar, compare o diff real com o plano e resuma exclusoes, decisoes de copiar/adaptar/reimplementar, escopo excedente e o que falta validar.
 
 Siga `sharingan-mirror` ou `sharingan-transplant` conforme o modo. Depois, indique `sharingan-validate`.
