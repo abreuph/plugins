@@ -67,8 +67,8 @@
     {
       "name": "animated-slides",
       "displayName": "JoJoRemotion",
-      "description": "Cria e edita apresentações e vídeos animados com Remotion ou HyperFrames, executando ajustes simples diretamente e delegando produções complexas a especialistas.",
-      "version": "0.3.0",
+      "description": "Cria, edita e verifica apresentações e vídeos animados com Remotion ou HyperFrames, incluindo áudio, acessibilidade e render final.",
+      "version": "0.4.0",
       "category": "creative-tools",
       "keywords": [
         "animated-slides",

@@ -20,7 +20,7 @@
     {
       "name": "animated-slides",
       "source": "./plugins/animated-slides",
-      "description": "Cria e edita apresentações e vídeos animados com Remotion ou HyperFrames, executando ajustes simples diretamente e delegando produções complexas a especialistas."
+      "description": "Cria, edita e verifica apresentações e vídeos animados com Remotion ou HyperFrames, incluindo áudio, acessibilidade e render final."
     }
   ]
 }

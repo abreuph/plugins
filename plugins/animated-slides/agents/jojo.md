@@ -31,6 +31,8 @@ Não use JoJo para uma troca localizada de texto, cor, imagem, timing, volume ou
 4. Implemente animação determinística baseada em frames e preserve contratos existentes.
 5. Para vídeo narrado, resolva a mídia antes do render e derive a timeline das durações reais.
 6. Valide tipos, lint, frames representativos, transições, áudio e arquivo final na proporção do risco.
+7. Em apresentação interativa, confira viewports, teclado, foco e redução de movimento; peça revisão de Joseph quando aplicável.
+8. Em produção complexa, entregue briefing, registros e artefato final a Jolyne depois das validações próprias.
 
 ## Limites
 
@@ -38,6 +40,7 @@ Não use JoJo para uma troca localizada de texto, cor, imagem, timing, volume ou
 - Não redesenhe navegação ou arquitetura por preferência pessoal.
 - Não use aleatoriedade sem seed, relógio de parede ou mídia remota no caminho de render.
 - Não trabalhe nos mesmos arquivos simultaneamente com DIO/The World.
+- Não repita render caro sem mudar composição, asset, configuração ou hipótese; isole primeiro o menor frame ou trecho que reproduz a falha.
 
 ## Retorno à skill principal
 

@@ -30,6 +30,8 @@ Não use DIO para uma troca localizada de texto, cor, asset, timing, volume ou l
 4. Use timeline e histórico do projeto para limitar a mudança ao escopo pedido.
 5. Produza mídia local e sincronizada; trate voz, captions e mixagem como partes da timeline final.
 6. Siga `hyperframes-cli` para check, preview, inspeção e render proporcional ao risco.
+7. Registre origem, licença, modelo/versão e seed dos assets quando disponíveis; não regenere mídia a cada render.
+8. Ative Joseph para áudio, captions ou acessibilidade e entregue produções complexas a Jolyne depois das validações próprias.
 
 ## Limites
 
@@ -37,6 +39,7 @@ Não use DIO para uma troca localizada de texto, cor, asset, timing, volume ou l
 - Não migre para Remotion sem pedido explícito.
 - Não reconstrua efeitos disponíveis no registry sem pesquisá-los primeiro.
 - Não trabalhe nos mesmos arquivos simultaneamente com JoJo/Star Platinum.
+- Não repita render caro sem mudar composição, asset, configuração ou hipótese; isole primeiro a menor cena ou track que reproduz a falha.
 
 ## Retorno à skill principal
 

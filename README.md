@@ -8,7 +8,7 @@ compatíveis com diferentes plataformas.
 
 | Plugin | Descrição | Versão |
 | --- | --- | --- |
-| [JoJoRemotion](plugins/animated-slides) | Criação e edição audiovisual com especialistas em Remotion e HyperFrames. | `0.3.0` |
+| [JoJoRemotion](plugins/animated-slides) | Produção audiovisual com áudio, acessibilidade e verificação independente. | `0.4.0` |
 | [CodeRune](plugins/coderune) | Revisão, refatoração e ciclo Forge/OpenSpec com especialistas. | `1.3.0` |
 | [Expansão de Domínio](plugins/expansao-de-dominio) | Análise multidomínio com impacto e verificação independente. | `1.2.0` |
 | [Sharingan](plugins/sharingan) | Transplante funcional com contratos e equivalência verificada. | `1.3.0` |

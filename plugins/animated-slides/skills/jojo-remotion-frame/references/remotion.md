@@ -27,6 +27,7 @@ Reutilize essa arquitetura apenas quando ela estiver presente. Leia o README loc
 - Dê `zIndex` explícito às camadas sobrepostas e confira os contextos criados por `transform`.
 - Deixe movimento ambiente sutil quando um slide puder permanecer indefinidamente na tela.
 - Preserve a lógica de navegação existente salvo quando a mudança pedida for nela.
+- Em apresentação interativa, respeite `prefers-reduced-motion`, mantenha foco visível e use controles semanticamente identificáveis.
 
 ## Vídeo completo com voz
 
@@ -44,7 +45,10 @@ Não faça TTS novamente em cada render. A voz e demais mídias devem estar reso
 
 - Rode a checagem de tipos e lint configurados pelo repositório.
 - Abra o player e inspecione o início, o final das entradas e alguns segundos de permanência em cada slide.
+- Para decks responsivos, confira pelo menos desktop 16:9, tablet retrato e celular em retrato e paisagem; nenhum slide deve depender de rolagem interna para revelar conteúdo essencial.
 - Confira pelo menos um quadro de cada cena e os dois lados de cada transição.
 - Renderize uma amostra curta antes do arquivo final quando o custo de render for relevante.
 - Valide o contêiner final com a ferramenta disponível, como `ffprobe`: duração, resolução, fps, codec e presença de áudio.
 - Escute trechos do começo, meio e fim; para uma entrega final, confira toda a fala e procure clipping, cortes de palavras e música excessiva.
+- Registre comandos, exit codes e propriedades do arquivo final. Use `NOT RUN` para qualquer gate não executado.
+- Em produção complexa, passe o render e as evidências a Jolyne; ative Joseph quando houver áudio, captions ou acessibilidade relevante.

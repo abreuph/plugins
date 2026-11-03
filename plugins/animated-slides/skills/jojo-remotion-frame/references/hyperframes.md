@@ -16,6 +16,8 @@ Use esta rota para um projeto HyperFrames existente ou quando ele for o framewor
    - `hyperframes-cli` para validação, preview e render;
    - `hyperframes-registry` antes de construir manualmente um efeito ou tratamento nomeado.
 
+Mídia gerada por serviço pago exige autorização e, quando possível, estimativa prévia. Congele o resultado local com origem, modelo/versão e seed disponíveis.
+
 As instruções dessas skills prevalecem para sintaxe, comandos, instalação, uso disponível e lifecycle. Não copie contratos do HyperFrames para o projeto nem improvise comandos quando o workflow puder ser carregado.
 
 ## Entrega audiovisual completa
@@ -35,4 +37,4 @@ Não trate uma trilha adicionada sobre slides como vídeo completo se ainda falt
 
 ## Verificação
 
-Siga `hyperframes-cli` para lint, check, preview e render. Antes da entrega, confira frames representativos de cada cena, todas as transições, o sincronismo da fala, as safe areas e as propriedades do arquivo final. Relate qualquer etapa não executada ou mídia provisória.
+Siga `hyperframes-cli` para lint, check, preview e render. Antes da entrega, confira frames representativos de cada cena, todas as transições, o sincronismo da fala, as safe areas e as propriedades do arquivo final. Registre comandos e exit codes; relate como `NOT RUN` qualquer etapa não executada ou mídia provisória. Em produção complexa, passe o render e as evidências a Jolyne; ative Joseph quando houver áudio, captions ou acessibilidade relevante.
