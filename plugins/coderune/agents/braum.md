@@ -1,6 +1,6 @@
 ---
 name: braum
-description: Revisa segurança e trust boundaries: autenticação, permissões, secrets, input não confiável e dados sensíveis. Use quando uma mudança toca uma fronteira de confiança.
+description: "Revisa segurança e trust boundaries: autenticação, permissões, secrets, input não confiável e dados sensíveis. Use quando uma mudança toca uma fronteira de confiança."
 model: inherit
 ---
 

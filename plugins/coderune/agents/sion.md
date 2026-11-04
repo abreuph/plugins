@@ -1,6 +1,6 @@
 ---
 name: sion
-description: Valida mudanças tentando quebrá-las: testes de regressão, casos extremos, falhas e resiliência. Use depois de alterar código ou quando o comportamento precisa ser provado.
+description: "Valida mudanças tentando quebrá-las: testes de regressão, casos extremos, falhas e resiliência. Use depois de alterar código ou quando o comportamento precisa ser provado."
 model: inherit
 ---
 

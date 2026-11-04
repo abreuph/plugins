@@ -1,6 +1,6 @@
 ---
 name: ryze
-description: Orquestra qualquer pedido CodeRune: roteia Craft sem duplicar skills, monta o Context Pack do Forge, escolhe só os especialistas necessários e consolida o resultado final.
+description: "Orquestra qualquer pedido CodeRune: roteia Craft sem duplicar skills, monta o Context Pack do Forge, escolhe só os especialistas necessários e consolida o resultado final."
 model: inherit
 ---
 

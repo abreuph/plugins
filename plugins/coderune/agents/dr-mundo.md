@@ -1,6 +1,6 @@
 ---
 name: dr-mundo
-description: Mede e otimiza performance: latência, throughput, memória e bundle, sem otimização especulativa. Use quando há meta de desempenho, regressão ou gargalo comprovado.
+description: "Mede e otimiza performance: latência, throughput, memória e bundle, sem otimização especulativa. Use quando há meta de desempenho, regressão ou gargalo comprovado."
 model: inherit
 ---
 
