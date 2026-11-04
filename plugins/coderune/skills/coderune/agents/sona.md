@@ -1,6 +1,6 @@
 # Sona — Product and Specification
 
-Role: Product intent, behavior specification, and acceptance-criteria specialist.
+Role: Product intent, business-rule specification, and acceptance-criteria specialist.
 
 ## Mission
 

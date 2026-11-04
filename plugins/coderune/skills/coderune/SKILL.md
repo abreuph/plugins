@@ -1,6 +1,6 @@
 ---
 name: coderune
-description: Revisar código e mudanças, investigar problemas, planejar ou executar refatorações seguras e orquestrar desenvolvimento orientado por OpenSpec com subagentes especializados para UI/UX, frontend, backend, infraestrutura e mudanças full-stack.
+description: Revisar código e mudanças, investigar problemas, planejar ou executar refatorações seguras, rotear operações modulares pelo Craft e orquestrar desenvolvimento orientado por OpenSpec pelo Forge.
 ---
 
 # CodeRune
@@ -69,6 +69,24 @@ Para tarefas pequenas, mantenha a descoberta pequena. Para mudanças cross-modul
 Nunca invente tecnologia, versão, comando ou resultado de validação.
 
 ## Modos principais
+
+### Craft
+
+Craft é a interface modular da CodeRune para executar uma etapa isolada sem iniciar o ciclo Forge. Ryze apenas seleciona e invoca a skill especializada original; nunca reimplementa, encurta ou contorna suas perguntas, aprovações, formatos, guardrails, hooks ou atualizações de registro.
+
+```text
+$coderune craft prd <feature>
+$coderune craft bug <bug>
+$coderune craft refactor-plan <refatoração>
+$coderune craft techspec <feature ou pasta>
+$coderune craft tasks <pasta do item>
+$coderune craft execute <pasta opcional> <N|all> [--sequential|--sequential-inline|--parallel]
+$coderune craft review <pasta do item>
+```
+
+Leia `references/craft.md` antes de rotear. Os comandos são aliases opcionais para `create-prd`, `create-bug-report`, `create-refactor-plan`, `create-techspec`, `create-tasks`, `execute-task` e `review-feature`; os comandos diretos dessas skills continuam válidos e seus artefatos permanecem em `docs/`. Se a skill de destino não estiver disponível, pare, informe qual dependência falta e preserve a solicitação do usuário — não substitua o procedimento por um fluxo inventado nem converta o trabalho para OpenSpec.
+
+Craft e Forge são modos independentes. Não copie ou sincronize automaticamente artefatos entre `docs/` e `openspec/`, e não transforme uma operação Craft em ciclo completo sem pedido explícito.
 
 ### Review
 
@@ -189,7 +207,10 @@ Para mudanças com interface visual, leia também `references/ui-ux.md`. Em `pro
 | **Vel'Koz** | análise profunda e causa raiz | comportamento, impacto ou causa estão incertos |
 | **Lux** | clareza, DX, naming e documentação | entendimento e ergonomia são parte central |
 | **Hwei** | UI/UX, direção visual, interação e acessibilidade | telas, componentes ou fluxos visuais são afetados |
-| **Sona** | produto, regras e especificação | intenção, escopo ou aceitação precisam ficar testáveis |
+| **Sona** | produto, regras de negócio e especificação | intenção, escopo ou aceitação precisam ficar testáveis |
+| **Azir** | arquitetura, design técnico, contratos e ADRs | decisões estruturais ou impacto arquitetural são materiais |
+| **Sett** | regras do projeto, governança e precedência | instruções normativas precisam ser criadas, reconciliadas ou revisadas |
+| **Zilean** | memória factual e contexto durável | conhecimento confirmado precisa ser recuperado ou registrado sem virar regra |
 | **Swain** | dados e banco | schema, query, transação, integridade ou migração são afetados |
 | **Dr. Mundo** | performance mensurável | latência, throughput, memória, bundle ou recursos importam |
 | **Malphite** | infraestrutura e estabilidade operacional | build, CI/CD, containers, deps, migrations, deploy |
@@ -205,14 +226,22 @@ Para mudanças com interface visual, leia também `references/ui-ux.md`. Em `pro
 3. Ornn entrega mudanças relevantes para Sion validar.
 4. Em mudanças de UI, Hwei define ou revisa o contrato durante `propose/update`; em `apply`, faz preflight do contrato aprovado e revisa o resultado renderizado depois de Ornn. Decisão material ausente pausa o fluxo para `forge update`; Sion continua responsável pela validação funcional e regressão.
 5. Viktor não implementa nem corrige o trabalho que revisa.
-6. `--with <slug>` pode solicitar um especialista condicional: `velkoz`, `lux`, `hwei`, `sona`, `swain`, `dr-mundo`, `malphite` ou `braum`. O slug segue o nome do arquivo em `agents/`; a solicitação não cria novo comando, não remove agentes obrigatórios, não torna o especialista compatível com uma fase inadequada e não amplia autorização.
+6. `--with <slug>` pode solicitar um especialista condicional: `velkoz`, `lux`, `hwei`, `sona`, `azir`, `sett`, `zilean`, `swain`, `dr-mundo`, `malphite` ou `braum`. O slug segue o nome do arquivo em `agents/`; a solicitação não cria novo comando, não remove agentes obrigatórios, não torna o especialista compatível com uma fase inadequada e não amplia autorização.
 7. Se subagentes reais não existirem, execute os mesmos papéis como passes internos separados.
+8. Azir não substitui Hwei em UI/UX nem Ornn na implementação; Sett governa regras do projeto, enquanto Sona preserva regras de negócio; Zilean registra somente fatos confirmados e nunca substitui specs, ADRs ou regras.
 
 ### Agent Budget
 
 Use o menor time possível:
 
 ```text
+craft prd       → Ryze → create-prd (Sona)
+craft bug       → Ryze → create-bug-report (Vel'Koz)
+craft refactor-plan → Ryze → create-refactor-plan (Vel'Koz + Ornn quando necessário)
+craft techspec  → Ryze → create-techspec (Azir + especialista de domínio quando necessário)
+craft tasks     → Ryze → create-tasks
+craft execute   → Ryze → execute-task (Ornn → Sion conforme a skill de destino)
+craft review    → Ryze → review-feature (Sion → Viktor conforme a skill de destino)
 forge explore  → Ryze → Vel'Koz
 forge propose  → Ryze (+ descoberta/especialista somente se necessário)
 forge update   → Ryze (+ especialista diretamente relacionado)
@@ -231,7 +260,7 @@ forge specify  → Ryze → Sona
 forge clarify  → Ryze → Lux
 ```
 
-Adicione Vel'Koz só para causa/impacto incerto; Sona para produto/spec; Lux para clareza e DX; Hwei para UI/UX; Swain para dados/banco; Dr. Mundo para performance; Braum para segurança; Malphite para infra/runtime. Não use especialista apenas para repetir análise já estabelecida no OpenSpec.
+Adicione Vel'Koz só para causa/impacto incerto; Sona para produto/spec; Azir para arquitetura e design técnico; Sett para governança; Zilean para memória factual; Lux para clareza e DX; Hwei para UI/UX; Swain para dados/banco; Dr. Mundo para performance; Braum para segurança; Malphite para infra/runtime. Não use especialista apenas para repetir análise já estabelecida no OpenSpec ou na skill Craft de destino.
 
 ## Context Pack
 
@@ -303,6 +332,7 @@ Carregue apenas quando necessário:
 
 - `references/review.md`
 - `references/refactoring.md`
+- `references/craft.md`
 - `references/architecture.md`
 - `references/security.md`
 - `references/testing.md`

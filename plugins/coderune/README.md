@@ -1,6 +1,6 @@
 # CodeRune
 
-**CodeRune** é uma skill global para **Code Review, Refactoring seguro e desenvolvimento orientado por especificações no modo Forge**.
+**CodeRune** é uma skill global para **operações modulares no modo Craft, Code Review, Refactoring seguro e desenvolvimento orientado por especificações no modo Forge**.
 
 Ela pode ser usada em projetos frontend, backend, infraestrutura, bibliotecas, APIs ou repositórios mistos, sem ficar presa a uma linguagem ou framework específico.
 
@@ -74,6 +74,7 @@ As referências não são tratadas como regras absolutas: o contexto do projeto,
 
 A CodeRune pode ser usada para:
 
+- `craft prd`, `bug`, `refactor-plan`, `techspec`, `tasks`, `execute` e `review` como aliases opcionais das skills Feature Flow originais;
 - revisão sem alterações;
 - revisão de diff, branch, Pull Request ou Merge Request;
 - revisão de arquivo;
@@ -106,7 +107,10 @@ A CodeRune agora organiza análises e mudanças por um pequeno time de especiali
 | **Vel'Koz** | análise profunda, rastreamento e causa raiz |
 | **Lux** | clareza, naming, documentação, DX e ergonomia |
 | **Hwei** | UI/UX, direção visual, interação, responsividade e acessibilidade |
-| **Sona** | produto, regras, escopo e critérios de aceitação |
+| **Sona** | produto, regras de negócio, escopo e critérios de aceitação |
+| **Azir** | arquitetura, design técnico, contratos e ADRs |
+| **Sett** | regras do projeto, governança e precedência |
+| **Zilean** | memória factual, contexto durável e glossário |
 | **Swain** | dados, banco, integridade, queries e migrations |
 | **Dr. Mundo** | performance mensurável, profiling e regressões |
 | **Malphite** | build, infraestrutura, dependências, migrations e estabilidade |
@@ -115,11 +119,18 @@ A CodeRune agora organiza análises e mudanças por um pequeno time de especiali
 | **Sion** | testes, regressão, edge cases e resiliência |
 | **Viktor** | revisão independente e veredito de prontidão |
 
-A CodeRune **não chama todos por padrão**. No Forge, o OpenSpec é a fonte de verdade e Ryze funciona como roteador de contexto. O fluxo padrão de implementação é **Ryze → Ornn → Sion**; especialistas entram somente quando existe um motivo técnico claro. Viktor permanece independente da implementação. `--with <slug>` aceita `velkoz`, `lux`, `hwei`, `sona`, `swain`, `dr-mundo`, `malphite` ou `braum`; isso não remove agentes obrigatórios nem amplia a fase.
+A CodeRune **não chama todos por padrão**. No Craft, Ryze delega à skill original e preserva integralmente seu contrato. No Forge, o OpenSpec é a fonte de verdade e Ryze funciona como roteador de contexto. O fluxo padrão de implementação é **Ryze → Ornn → Sion**; especialistas entram somente quando existe um motivo técnico claro. Viktor permanece independente da implementação. `--with <slug>` aceita `velkoz`, `lux`, `hwei`, `sona`, `azir`, `sett`, `zilean`, `swain`, `dr-mundo`, `malphite` ou `braum`; isso não remove agentes obrigatórios nem amplia a fase.
 
 Exemplos:
 
 ```text
+craft prd           → Ryze → create-prd (Sona)
+craft bug           → Ryze → create-bug-report (Vel'Koz)
+craft refactor-plan → Ryze → create-refactor-plan
+craft techspec      → Ryze → create-techspec (Azir)
+craft tasks         → Ryze → create-tasks
+craft execute       → Ryze → execute-task
+craft review        → Ryze → review-feature
 forge explore       → Ryze → Vel'Koz
 forge propose       → Ryze (+ especialista quando necessário)
 forge update        → Ryze (+ especialista diretamente relacionado)
@@ -140,6 +151,22 @@ forge clarify       → Ryze → Lux
 
 Os contratos detalhados estão em `agents/`.
 
+## Craft
+
+Craft fornece uma interface CodeRune opcional para as skills modulares já instaladas:
+
+```text
+$coderune craft prd <feature>
+$coderune craft bug <bug>
+$coderune craft refactor-plan <refatoração>
+$coderune craft techspec <feature ou pasta>
+$coderune craft tasks <pasta do item>
+$coderune craft execute <pasta opcional> <N|all> [modo]
+$coderune craft review <pasta do item>
+```
+
+Cada comando delega para `create-prd`, `create-bug-report`, `create-refactor-plan`, `create-techspec`, `create-tasks`, `execute-task` ou `review-feature`. As skills diretas continuam funcionando e permanecem como autoridade do procedimento. Craft não copia sua lógica, não pula perguntas ou aprovações, não muda formatos e não converte automaticamente `docs/` para `openspec/`. Se a skill de destino não estiver instalada, a operação para e informa a dependência ausente.
+
 ## Forge e OpenSpec
 
 A CodeRune inclui dentro da própria pasta o ciclo `explore → propose → update → apply → review → sync → archive`.
@@ -156,6 +183,7 @@ Depois disso, a skill pode ser chamada, por exemplo, com:
 
 ```text
 $coderune forge propose criar autenticação com JWT
+$coderune craft prd criar autenticação com JWT
 $coderune forge propose otimizar busca --with dr-mundo
 $coderune forge apply criar-autenticacao-com-jwt
 $coderune forge review criar-autenticacao-com-jwt
@@ -182,6 +210,9 @@ coderune/
 │   ├── lux.md
 │   ├── hwei.md
 │   ├── sona.md
+│   ├── azir.md
+│   ├── sett.md
+│   ├── zilean.md
 │   ├── swain.md
 │   ├── dr-mundo.md
 │   ├── malphite.md
@@ -191,6 +222,7 @@ coderune/
 │   └── viktor.md
 ├── references/
 │   ├── architecture.md
+│   ├── craft.md
 │   ├── engineering-references.md
 │   ├── engineering-guidelines.md
 │   ├── naming-clean-code.md
@@ -235,7 +267,7 @@ O objetivo é identificar os problemas que realmente importam e melhorar o softw
 
 ## Comandos conversacionais
 
-`$coderune help`, `review`, `refactor`, os sete comandos do ciclo Forge e os atalhos `forge fix|secure|migrate|data|optimize|design|specify|clarify`.
+`$coderune help`, `craft`, `review`, `refactor`, os sete comandos do ciclo Forge e os atalhos `forge fix|secure|migrate|data|optimize|design|specify|clarify`.
 
 ## Slash commands
 
@@ -244,6 +276,7 @@ No Cursor e no Claude, os slash commands ficam visíveis pelo diretório `comman
 | Slash command | `$coderune` | Modo |
 | --- | --- | --- |
 | `/coderune-help` | `help` | ajuda/orquestração |
+| `/coderune-craft` | `craft` | roteamento modular para skills Feature Flow |
 | `/coderune-review` | `review` | Review geral |
 | `/coderune-refactor` | `refactor` | Refactor |
 | `/coderune-explore` | `forge explore` | Forge / Explore |

@@ -1,6 +1,6 @@
 ---
 name: sona
-description: Transforma intenção de produto em comportamento especificado e critérios de aceitação testáveis, sem inventar decisões. Use em forge propose/update/specify quando escopo ou regras estão vagos.
+description: Transforma intenção de produto e regras de negócio em comportamento especificado e critérios de aceitação testáveis, sem inventar decisões.
 model: inherit
 ---
 
