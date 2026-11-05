@@ -1,11 +1,38 @@
 ---
 name: coderune
-description: Revisar código e mudanças, investigar problemas, planejar ou executar refatorações seguras, rotear operações modulares pelo Craft e orquestrar desenvolvimento orientado por OpenSpec pelo Forge.
+description: Use para revisar código, refatorar com segurança, rotear operações Craft e conduzir mudanças orientadas por OpenSpec com especialistas.
 ---
 
 # CodeRune
 
 CodeRune é uma skill global de **Code Review, Refactoring e desenvolvimento orientado por OpenSpec**. Ela funciona em qualquer stack e deve adaptar sua análise ao projeto real, nunca a suposições genéricas.
+
+## Purpose
+
+Selecionar o menor fluxo capaz de resolver a solicitação, preservar requisitos e trabalho existente e produzir mudanças ou vereditos sustentados por validação real.
+
+## Prerequisites
+
+- acesso ao código, diff ou artefatos de planejamento que definem o escopo;
+- instruções do repositório e comandos oficiais do projeto quando existirem;
+- para Craft, disponibilidade da skill especializada de destino;
+- para `forge apply`, `review`, `sync` ou `archive`, uma mudança OpenSpec identificável e compatível com a fase solicitada.
+
+## Limitations
+
+- não emula uma skill Craft ausente nem converte o pedido silenciosamente para Forge;
+- não implementa durante fases somente de exploração, planejamento ou revisão;
+- não aprova UI sem evidência renderizada quando o comportamento visual for material;
+- não declara testes, build, segurança ou equivalência como aprovados quando não foram executados.
+
+## Troubleshooting
+
+| Problema | Causa provável | Ação segura |
+| --- | --- | --- |
+| Skill Craft indisponível | dependência não instalada | parar e identificar a skill necessária |
+| Mudança OpenSpec incompleta | requisito, task ou decisão ausente | usar `forge propose` ou `forge update` |
+| Plano contradiz implementação | descoberta material durante `apply` | interromper a execução e atualizar o plano |
+| Validação indisponível | ferramenta, ambiente ou acesso ausente | registrar `NOT RUN` ou `BLOCKED` e o risco residual |
 
 ## Core rule
 
@@ -67,6 +94,12 @@ Antes de editar, descubra apenas o necessário para entender:
 Para tarefas pequenas, mantenha a descoberta pequena. Para mudanças cross-module, contratos, dados, segurança, infraestrutura ou arquitetura, amplie a inspeção.
 
 Nunca invente tecnologia, versão, comando ou resultado de validação.
+
+## Comandos
+
+Aceite invocações no formato `$coderune <comando>` como atalhos conversacionais, nunca como executáveis do shell. Quando o usuário pedir `help`, uma lista de comandos, parâmetros ou equivalências com slash commands, leia `references/commands.md` por completo. Para uma execução já inequívoca, carregue somente a referência do modo escolhido.
+
+O texto explícito do usuário prevalece sobre padrões do comando. Um comando não amplia autorização, não remove agentes obrigatórios e não permite atravessar automaticamente limites entre planejamento, implementação, revisão, sync e archive.
 
 ## Modos principais
 
@@ -332,6 +365,7 @@ Carregue apenas quando necessário:
 
 - `references/review.md`
 - `references/refactoring.md`
+- `references/commands.md`
 - `references/craft.md`
 - `references/architecture.md`
 - `references/security.md`

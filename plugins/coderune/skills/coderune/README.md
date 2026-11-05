@@ -222,6 +222,7 @@ coderune/
 │   └── viktor.md
 ├── references/
 │   ├── architecture.md
+│   ├── commands.md
 │   ├── craft.md
 │   ├── engineering-references.md
 │   ├── engineering-guidelines.md

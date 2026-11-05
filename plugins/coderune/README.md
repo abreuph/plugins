@@ -222,6 +222,7 @@ coderune/
 │   └── viktor.md
 ├── references/
 │   ├── architecture.md
+│   ├── commands.md
 │   ├── craft.md
 │   ├── engineering-references.md
 │   ├── engineering-guidelines.md
@@ -267,7 +268,7 @@ O objetivo é identificar os problemas que realmente importam e melhorar o softw
 
 ## Comandos conversacionais
 
-`$coderune help`, `craft`, `review`, `refactor`, os sete comandos do ciclo Forge e os atalhos `forge fix|secure|migrate|data|optimize|design|specify|clarify`.
+`$coderune help`, `craft`, `review`, `refactor`, os sete comandos do ciclo Forge e os atalhos `forge fix|secure|migrate|data|optimize|design|specify|clarify`. O catálogo completo, incluindo parâmetros, modos de execução e equivalentes slash, fica em `references/commands.md`.
 
 ## Slash commands
 

@@ -1,11 +1,46 @@
 ---
 name: sharingan
-description: Analisar e catalogar funcionalidades de um projeto autorizado, replica-lo por completo ou transplantar funcionalidades selecionadas para outro projeto, adaptando codigo, estrutura e identidade sem carregar historico Git, segredos ou artefatos descartaveis. Também verifica equivalência funcional com evidências e revisa UI quando aplicável. Use quando o usuario quiser inventariar, clonar, integrar, verificar, renomear, rebrandear ou criar uma variante de um projeto existente. Nao use para copiar software sem permissao ou contornar licencas.
+description: Use para catalogar, espelhar, transplantar ou rebrandear projetos autorizados, preservando licenças, segurança e equivalência funcional.
 ---
 
 # Sharingan
 
 Replique o projeto com fidelidade primeiro; personalize depois. O resultado deve manter o comportamento original, salvo quando o usuario pedir mudancas funcionais.
+
+## Purpose
+
+Mapear ou transferir comportamento comprovado entre projetos autorizados, mantendo rastreabilidade, limites de licença e uma separação clara entre descoberta, planejamento, execução e verificação independente.
+
+## Prerequisites
+
+- acesso de leitura à origem e, quando houver alteração, acesso autorizado ao destino;
+- licença compatível, propriedade do código ou autorização explícita para a reutilização pretendida;
+- escopo identificável: espelho completo, catálogo, transplante, identidade, validação ou equivalência;
+- ferramentas e credenciais específicas do projeto disponíveis somente quando a verificação realmente exigir seu uso.
+
+## Examples
+
+```text
+$sharingan list --source "C:\projetos\origem" --depth full
+$sharingan integrate AI-01 --source "C:\projetos\origem" --target "C:\projetos\destino" --dry-run
+$sharingan verify AI-01 --source "C:\projetos\origem" --target "C:\projetos\destino"
+```
+
+## Limitations
+
+- não contorna licenças, autorização, controles de acesso ou restrições de distribuição;
+- não transfere histórico Git, segredos, dados de produção ou artefatos descartáveis por padrão;
+- não declara equivalência quando requisitos, invariantes, testes ou evidências relevantes estiverem ausentes;
+- não trata semelhança visual ou presença de arquivos como prova suficiente de equivalência funcional.
+
+## Troubleshooting
+
+| Problema | Causa provável | Ação segura |
+| --- | --- | --- |
+| Origem inacessível | caminho, credencial ou ref inválido | interromper e solicitar acesso ou referência verificável |
+| Destino diverge do plano | contrato, dependência ou arquitetura não mapeada | voltar para `compare`/`plan` antes de editar |
+| Validação não executa | ferramenta ou ambiente indisponível | registrar `GAP` e não declarar sucesso |
+| Equivalência inconclusiva | evidência insuficiente ou divergente | emitir veredito parcial com risco residual |
 
 ## Escolher o modo
 
