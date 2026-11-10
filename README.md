@@ -13,6 +13,7 @@ compatíveis com diferentes plataformas.
 | [Expansão de Domínio](plugins/expansao-de-dominio) | Análise multidomínio com impacto e verificação independente. | `1.2.0` |
 | [Sharingan](plugins/sharingan) | Transplante funcional com contratos e equivalência verificada. | `1.3.0` |
 | [GetOverHere](plugins/get-over-here) | Operações Git seguras com Scorpion, backups, rebase e resolução de conflitos. | `0.1.0` |
+| [Alquimia](plugins/alquimia) | Infraestrutura, deploy e operação segura de servidores com Edward. | `0.1.0` |
 
 ## Estrutura
 
@@ -68,6 +69,7 @@ codex plugin add coderune@personal
 codex plugin add expansao-de-dominio@personal
 codex plugin add sharingan@personal
 codex plugin add get-over-here@personal
+codex plugin add alquimia@personal
 ```
 
 Use uma nova conversa depois da instalação para carregar as skills instaladas.

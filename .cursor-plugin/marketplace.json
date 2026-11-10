@@ -26,6 +26,11 @@
       "name": "get-over-here",
       "source": "./plugins/get-over-here",
       "description": "Executa operações Git de ponta a ponta com diagnóstico, backups, rebases, reorganização de branches, resolução de conflitos e recuperação segura."
+    },
+    {
+      "name": "alquimia",
+      "source": "./plugins/alquimia",
+      "description": "Planeja, configura, publica e opera aplicações em servidores VPS ou cloud com diagnóstico, segurança, Docker, Nginx, HTTPS, backups e recuperação."
     }
   ]
 }

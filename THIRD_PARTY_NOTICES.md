@@ -20,3 +20,8 @@ Os avisos de referências e materiais de terceiros usados pelo `coderune` estão
 
 O aviso referente à imagem temática de Scorpion está preservado em
 `plugins/get-over-here/THIRD_PARTY_NOTICES.md`.
+
+## Alquimia
+
+O aviso referente à imagem temática de Edward Elric está preservado em
+`plugins/alquimia/THIRD_PARTY_NOTICES.md`.

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Alquimia"
+  short_description: "Infraestrutura e deploy seguro com Edward"
+  default_prompt: "Use $alquimia e o fluxo Renkinjutsu para diagnosticar este ambiente, propor um plano seguro e executar somente após minha confirmação."

@@ -1,0 +1,22 @@
+{
+  "name": "alquimia",
+  "description": "Planeja, configura, publica e opera aplicações em servidores VPS ou cloud com diagnóstico, segurança, Docker, Nginx, HTTPS, backups e recuperação.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Pedro Henrique Abreu da Silva",
+    "url": "https://github.com/abreuph"
+  },
+  "homepage": "https://github.com/abreuph/plugins/tree/main/plugins/alquimia",
+  "repository": "https://github.com/abreuph/plugins",
+  "keywords": [
+    "infrastructure",
+    "servers",
+    "docker",
+    "nginx",
+    "deployment"
+  ],
+  "skills": "./skills/",
+  "agents": "./agents/",
+  "commands": "./commands/",
+  "icon": "./assets/logo.jpg"
+}

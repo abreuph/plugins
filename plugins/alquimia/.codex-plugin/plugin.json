@@ -1,0 +1,35 @@
+{
+  "name": "alquimia",
+  "description": "Planeja, configura, publica e opera aplicações em servidores VPS ou cloud com diagnóstico, segurança, Docker, Nginx, HTTPS, backups e recuperação.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Pedro Henrique Abreu da Silva",
+    "url": "https://github.com/abreuph"
+  },
+  "homepage": "https://github.com/abreuph/plugins/tree/main/plugins/alquimia",
+  "repository": "https://github.com/abreuph/plugins",
+  "keywords": [
+    "infrastructure",
+    "servers",
+    "docker",
+    "nginx",
+    "deployment"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Alquimia",
+    "shortDescription": "Infraestrutura e deploy seguro com Edward.",
+    "longDescription": "Planeja, configura, publica e opera aplicações em servidores VPS ou cloud com diagnóstico, segurança, Docker, Nginx, HTTPS, backups e recuperação.",
+    "developerName": "Pedro Henrique Abreu da Silva",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Interactive",
+      "Write"
+    ],
+    "websiteURL": "https://github.com/abreuph/plugins",
+    "defaultPrompt": "Use $alquimia e o fluxo Renkinjutsu para diagnosticar este ambiente, propor um plano seguro e executar somente após minha confirmação."
+  },
+  "icon": "./assets/logo.jpg",
+  "logo": "./assets/logo.jpg",
+  "composerIcon": "./assets/logo.jpg"
+}
