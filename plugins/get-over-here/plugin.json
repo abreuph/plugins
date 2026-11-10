@@ -1,0 +1,10 @@
+{
+  "name": "get-over-here",
+  "description": "Executa operações Git de ponta a ponta com diagnóstico, backups, rebases, reorganização de branches, resolução de conflitos e recuperação segura.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Pedro Henrique Abreu da Silva",
+    "url": "https://github.com/abreuph"
+  },
+  "icon": "./assets/logo.png"
+}

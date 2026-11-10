@@ -1,0 +1,4 @@
+interface:
+  display_name: "GetOverHere"
+  short_description: "Git seguro com Scorpion e backups"
+  default_prompt: "Use $get-over-here para executar esta operação Git com diagnóstico, backup proporcional, confirmação antes de publicação ou descarte e validação do estado final."

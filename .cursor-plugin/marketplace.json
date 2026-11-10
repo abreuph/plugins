@@ -21,6 +21,11 @@
       "name": "jojo-remotion-frame",
       "source": "./plugins/jojo-remotion-frame",
       "description": "Cria, edita e verifica apresentações e vídeos animados com Remotion ou HyperFrames, incluindo áudio, acessibilidade e render final."
+    },
+    {
+      "name": "get-over-here",
+      "source": "./plugins/get-over-here",
+      "description": "Executa operações Git de ponta a ponta com diagnóstico, backups, rebases, reorganização de branches, resolução de conflitos e recuperação segura."
     }
   ]
 }

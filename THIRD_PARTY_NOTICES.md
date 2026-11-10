@@ -15,3 +15,8 @@ da Silva mantém e publica esta variante no marketplace.
 
 Os avisos de referências e materiais de terceiros usados pelo `coderune` estão preservados em
 `plugins/coderune/THIRD_PARTY_NOTICES.md`.
+
+## Get Over Here
+
+O aviso referente à imagem temática de Scorpion está preservado em
+`plugins/get-over-here/THIRD_PARTY_NOTICES.md`.

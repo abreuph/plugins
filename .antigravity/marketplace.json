@@ -82,6 +82,24 @@
       "source": "./plugins/jojo-remotion-frame",
       "homepage": "https://github.com/abreuph/plugins/tree/main/plugins/jojo-remotion-frame",
       "repository": "https://github.com/abreuph/plugins"
+    },
+    {
+      "name": "get-over-here",
+      "displayName": "GetOverHere",
+      "description": "Executa operações Git de ponta a ponta com diagnóstico, backups, rebases, reorganização de branches, resolução de conflitos e recuperação segura.",
+      "version": "0.1.0",
+      "category": "developer-tools",
+      "keywords": [
+        "git",
+        "rebase",
+        "merge",
+        "conflicts",
+        "branches"
+      ],
+      "dir": "get-over-here",
+      "source": "./plugins/get-over-here",
+      "homepage": "https://github.com/abreuph/plugins/tree/main/plugins/get-over-here",
+      "repository": "https://github.com/abreuph/plugins"
     }
   ]
 }

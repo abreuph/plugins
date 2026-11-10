@@ -1,0 +1,22 @@
+{
+  "name": "get-over-here",
+  "description": "Executa operações Git de ponta a ponta com diagnóstico, backups, rebases, reorganização de branches, resolução de conflitos e recuperação segura.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Pedro Henrique Abreu da Silva",
+    "url": "https://github.com/abreuph"
+  },
+  "homepage": "https://github.com/abreuph/plugins/tree/main/plugins/get-over-here",
+  "repository": "https://github.com/abreuph/plugins",
+  "keywords": [
+    "git",
+    "rebase",
+    "merge",
+    "conflicts",
+    "branches"
+  ],
+  "skills": "./skills/",
+  "agents": "./agents/",
+  "commands": "./commands/",
+  "icon": "./assets/logo.png"
+}
