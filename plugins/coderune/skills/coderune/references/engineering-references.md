@@ -2,7 +2,7 @@
 
 ## Purpose
 
-CodeRune is not limited to a closed bibliography.
+CodeRune does not depend on a closed bibliography.
 
 The books and standards listed in this document are strong conceptual references, but they are not absolute rules and they are not the only sources CodeRune may use.
 

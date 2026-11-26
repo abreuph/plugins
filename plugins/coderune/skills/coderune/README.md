@@ -176,7 +176,7 @@ Não é necessário instalar plugin, skills `openspec-*`, CLI OpenSpec, Node.js 
 Para compartilhar, copie a pasta completa `coderune` para o diretório de skills do outro usuário. No Windows, normalmente:
 
 ```text
-C:\Users\<usuario>\.codex\skills\coderune
+%USERPROFILE%\.codex\skills\coderune
 ```
 
 Depois disso, a skill pode ser chamada, por exemplo, com:
@@ -203,7 +203,6 @@ A CodeRune classifica o risco e mantém a cadeia `Requirement → AC-NNN → Tas
 coderune/
 ├── SKILL.md
 ├── README.md
-├── THIRD_PARTY_NOTICES.md
 ├── agents/
 │   ├── ryze.md
 │   ├── velkoz.md
@@ -242,16 +241,19 @@ coderune/
 │   │   ├── sync.md
 │   │   ├── archive.md
 │   │   └── update.md
+│   ├── forge.md
+│   ├── warriors.md
+│   ├── THIRD_PARTY_NOTICES.md
+│   ├── templates/
+│   │   ├── forge-request.md
+│   │   ├── evidence-summary.md
+│   │   ├── refactor-plan.md
+│   │   └── review-report.md
 │   ├── refactoring.md
 │   ├── review.md
 │   ├── security.md
 │   ├── testing.md
 │   └── ui-ux.md
-└── templates/
-    ├── forge-request.md
-    ├── evidence-summary.md
-    ├── refactor-plan.md
-    └── review-report.md
 ```
 
 Os arquivos em `agents/` definem os especialistas e suas regras de delegação.
