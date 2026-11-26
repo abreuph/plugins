@@ -173,7 +173,7 @@ Preserve comportamento observável, salvo quando o usuário pedir explicitamente
 
 Forge é o fluxo autocontido de desenvolvimento orientado por especificação. Fases: `explore`, `propose`, `update`, `apply`, `review`, `sync`, `archive`; atalhos: `fix`, `secure`, `migrate`, `data`, `optimize`, `design`, `specify`, `clarify` (ex.: `$coderune forge apply <mudança>`).
 
-Leia `references/forge.md` (sintaxe, roteamento e limites de fase), `references/openspec.md` e, para atalho, `references/specialized-routes.md`; depois leia **somente o workflow escolhido** em `references/openspec-workflows/`.
+Antes de qualquer fase Forge, leia `references/forge.md` (sintaxe, roteamento e limites de fase) e `references/openspec.md` (contrato OpenSpec); em `apply`, `review`, `sync` e `archive`, leia também `references/traceability.md`. Para atalho, leia `references/specialized-routes.md`; depois leia **somente o workflow escolhido** em `references/openspec-workflows/`.
 
 Limites essenciais: OpenSpec é a fonte de verdade; `explore` e `propose` não implementam; `update` altera só planejamento; `review` não edita código; `apply` implementa só a mudança selecionada e, se o plano precisar mudar, para e usa `forge update`; `archive` só após review e sync. Sem fase explícita, escolha a menor próxima ação coerente. Não passe de planejamento a implementação quando isso exigir nova autorização.
 
@@ -198,7 +198,7 @@ Para mudanças com interface visual, leia também `references/ui-ux.md`. Em `pro
 
 ## Rune Warriors
 
-**Ryze** é o orquestrador; os demais são especialistas de roteamento, não role-play. Use o menor time possível e leia só o arquivo do agente selecionado em `references/agents/`.
+**Ryze** é o orquestrador; os demais são especialistas de roteamento, não role-play. Use o menor time possível e antes de acionar um especialista, leia o arquivo dele em `references/agents/<slug>.md` (só o dos selecionados): é ali que estão seus limites e formato de resposta.
 
 Especialistas: Ryze (escopo e síntese), Vel'Koz (causa raiz), Lux (clareza/DX), Hwei (UI/UX), Sona (produto/spec), Azir (arquitetura), Sett (governança), Zilean (memória factual), Swain (dados), Dr. Mundo (performance), Malphite (infra), Braum (segurança), Ornn (implementação), Sion (testes), Viktor (revisão independente).
 
