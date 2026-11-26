@@ -149,7 +149,7 @@ forge specify       → Ryze → Sona
 forge clarify       → Ryze → Lux
 ```
 
-Os contratos detalhados estão em `agents/`.
+Os contratos detalhados estão em `references/agents/`.
 
 ## Craft
 
@@ -203,22 +203,6 @@ A CodeRune classifica o risco e mantém a cadeia `Requirement → AC-NNN → Tas
 coderune/
 ├── SKILL.md
 ├── README.md
-├── agents/
-│   ├── ryze.md
-│   ├── velkoz.md
-│   ├── lux.md
-│   ├── hwei.md
-│   ├── sona.md
-│   ├── azir.md
-│   ├── sett.md
-│   ├── zilean.md
-│   ├── swain.md
-│   ├── dr-mundo.md
-│   ├── malphite.md
-│   ├── braum.md
-│   ├── ornn.md
-│   ├── sion.md
-│   └── viktor.md
 ├── references/
 │   ├── architecture.md
 │   ├── commands.md
@@ -241,6 +225,22 @@ coderune/
 │   │   ├── sync.md
 │   │   ├── archive.md
 │   │   └── update.md
+│   ├── agents/
+│   │   ├── ryze.md
+│   │   ├── velkoz.md
+│   │   ├── lux.md
+│   │   ├── hwei.md
+│   │   ├── sona.md
+│   │   ├── azir.md
+│   │   ├── sett.md
+│   │   ├── zilean.md
+│   │   ├── swain.md
+│   │   ├── dr-mundo.md
+│   │   ├── malphite.md
+│   │   ├── braum.md
+│   │   ├── ornn.md
+│   │   ├── sion.md
+│   │   └── viktor.md
 │   ├── forge.md
 │   ├── warriors.md
 │   ├── THIRD_PARTY_NOTICES.md
@@ -256,7 +256,7 @@ coderune/
 │   └── ui-ux.md
 ```
 
-Os arquivos em `agents/` definem os especialistas e suas regras de delegação.
+Os arquivos em `references/agents/` definem os especialistas e suas regras de delegação.
 
 Os arquivos em `references/` contêm as instruções técnicas internas e permanecem em inglês.
 

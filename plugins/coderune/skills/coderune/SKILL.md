@@ -2,7 +2,7 @@
 name: coderune
 description: Use when reviewing code, refactoring safely, routing Craft operations or driving OpenSpec changes with specialists. Funciona em qualquer stack.
 metadata:
-  author: Pedro Henrique
+  author: Pedro Henrique <abreuph@live.com>
   tags: [code-review, refactoring, openspec, craft, agents]
 ---
 
@@ -198,7 +198,7 @@ Para mudanças com interface visual, leia também `references/ui-ux.md`. Em `pro
 
 ## Rune Warriors
 
-**Ryze** é o orquestrador; os demais são especialistas de roteamento, não role-play. Use o menor time possível e leia só o arquivo do agente selecionado em `agents/`.
+**Ryze** é o orquestrador; os demais são especialistas de roteamento, não role-play. Use o menor time possível e leia só o arquivo do agente selecionado em `references/agents/`.
 
 Especialistas: Ryze (escopo e síntese), Vel'Koz (causa raiz), Lux (clareza/DX), Hwei (UI/UX), Sona (produto/spec), Azir (arquitetura), Sett (governança), Zilean (memória factual), Swain (dados), Dr. Mundo (performance), Malphite (infra), Braum (segurança), Ornn (implementação), Sion (testes), Viktor (revisão independente).
 

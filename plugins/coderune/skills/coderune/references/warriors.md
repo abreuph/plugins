@@ -29,7 +29,7 @@ Detalhe carregado sob demanda a partir de `SKILL.md`.
 3. Ornn entrega mudanças relevantes para Sion validar.
 4. Em mudanças de UI, Hwei define ou revisa o contrato durante `propose/update`; em `apply`, faz preflight do contrato aprovado e revisa o resultado renderizado depois de Ornn. Decisão material ausente pausa o fluxo para `forge update`; Sion continua responsável pela validação funcional e regressão.
 5. Viktor não implementa nem corrige o trabalho que revisa.
-6. `--with <slug>` pode solicitar um especialista condicional: `velkoz`, `lux`, `hwei`, `sona`, `azir`, `sett`, `zilean`, `swain`, `dr-mundo`, `malphite` ou `braum`. O slug segue o nome do arquivo em `agents/`; a solicitação não cria novo comando, não remove agentes obrigatórios, não torna o especialista compatível com uma fase inadequada e não amplia autorização.
+6. `--with <slug>` pode solicitar um especialista condicional: `velkoz`, `lux`, `hwei`, `sona`, `azir`, `sett`, `zilean`, `swain`, `dr-mundo`, `malphite` ou `braum`. O slug segue o nome do arquivo em `references/agents/`; a solicitação não cria novo comando, não remove agentes obrigatórios, não torna o especialista compatível com uma fase inadequada e não amplia autorização.
 7. Se subagentes reais não existirem, execute os mesmos papéis como passes internos separados.
 8. Azir não substitui Hwei em UI/UX nem Ornn na implementação; Sett governa regras do projeto, enquanto Sona preserva regras de negócio; Zilean registra somente fatos confirmados e nunca substitui specs, ADRs ou regras.
 
