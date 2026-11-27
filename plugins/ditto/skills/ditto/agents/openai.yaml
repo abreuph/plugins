@@ -1,0 +1,4 @@
+interface:
+  display_name: "Ditto"
+  short_description: "Clona e reconcilia dados entre ambientes"
+  default_prompt: "Use $ditto para analisar e copiar dados de uma origem para um ambiente de destino com validação de paridade."

@@ -1,0 +1,27 @@
+{
+  "name": "ditto",
+  "displayName": "Ditto",
+  "description": "Clona, reconcilia e valida dados entre ambientes autorizados, preservando relacionamentos, privacidade e paridade funcional.",
+  "version": "0.1.0",
+  "repository": "https://github.com/abreuph/plugins",
+  "homepage": "https://github.com/abreuph/plugins/tree/main/plugins/ditto",
+  "keywords": [
+    "data-cloning",
+    "data-migration",
+    "data-reconciliation",
+    "fixtures",
+    "masking"
+  ],
+  "skills": "./skills/",
+  "author": {
+    "name": "Pedro Henrique Abreu da Silva"
+  },
+  "category": "developer-tools",
+  "tags": [
+    "data-cloning",
+    "data-migration",
+    "data-reconciliation"
+  ],
+  "agents": "./agents/",
+  "icon": "./assets/logo.jpg"
+}
