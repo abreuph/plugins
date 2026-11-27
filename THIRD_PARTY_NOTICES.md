@@ -25,3 +25,8 @@ O aviso referente à imagem temática de Scorpion está preservado em
 
 O aviso referente à imagem temática de Edward Elric está preservado em
 `plugins/alquimia/THIRD_PARTY_NOTICES.md`.
+
+## Ditto
+
+O aviso referente à imagem temática de Ditto está preservado em
+`plugins/ditto/THIRD_PARTY_NOTICES.md`.

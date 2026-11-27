@@ -14,6 +14,7 @@ compatíveis com diferentes plataformas.
 | [Sharingan](plugins/sharingan) | Transplante funcional com contratos e equivalência verificada. | `1.3.0` |
 | [GetOverHere](plugins/get-over-here) | Operações Git seguras com Scorpion, backups, rebase e resolução de conflitos. | `0.1.0` |
 | [Alquimia](plugins/alquimia) | Infraestrutura, deploy e operação segura de servidores com Edward. | `0.1.0` |
+| [Ditto](plugins/ditto) | Clonagem, reconciliação e validação segura de dados entre ambientes. | `0.1.0` |
 
 ## Estrutura
 
@@ -70,6 +71,7 @@ codex plugin add expansao-de-dominio@personal
 codex plugin add sharingan@personal
 codex plugin add get-over-here@personal
 codex plugin add alquimia@personal
+codex plugin add ditto@personal
 ```
 
 Use uma nova conversa depois da instalação para carregar as skills instaladas.

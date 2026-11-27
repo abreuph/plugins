@@ -113,6 +113,23 @@
       "source": "./plugins/alquimia",
       "homepage": "https://github.com/abreuph/plugins/tree/main/plugins/alquimia",
       "repository": "https://github.com/abreuph/plugins"
+    },
+    {
+      "name": "ditto",
+      "displayName": "Ditto",
+      "description": "Clona, reconcilia e valida dados entre ambientes autorizados, preservando relacionamentos, privacidade e paridade funcional.",
+      "version": "0.1.0",
+      "category": "developer-tools",
+      "keywords": [
+        "data-cloning",
+        "data-migration",
+        "data-reconciliation",
+        "fixtures",
+        "masking"
+      ],
+      "source": "./plugins/ditto",
+      "homepage": "https://github.com/abreuph/plugins/tree/main/plugins/ditto",
+      "repository": "https://github.com/abreuph/plugins"
     }
   ]
 }

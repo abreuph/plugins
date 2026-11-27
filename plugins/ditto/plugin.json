@@ -1,0 +1,10 @@
+{
+  "name": "ditto",
+  "description": "Clona, reconcilia e valida dados entre ambientes autorizados, preservando relacionamentos, privacidade e paridade funcional.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Pedro Henrique Abreu da Silva",
+    "url": "https://github.com/abreuph"
+  },
+  "icon": "./assets/logo.jpg"
+}
