@@ -1,7 +1,7 @@
 {
   "name": "baron",
   "description": "Analisa investimentos, planejamento patrimonial e carteiras com dados atualizados, perfil de risco, tributação e cenários.",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "author": {
     "name": "Pedro Henrique Abreu da Silva",
     "url": "https://github.com/abreuph"
@@ -25,9 +25,9 @@
       "Interactive"
     ],
     "websiteURL": "https://github.com/abreuph/plugins",
-    "defaultPrompt": "Use $baron para analisar meus investimentos e planejamento patrimonial com dados atuais e riscos explícitos."
+    "defaultPrompt": "Use $baron para analisar meus investimentos e planejamento patrimonial com dados atuais e riscos explícitos.",
+    "logo": "./assets/logo.png",
+    "composerIcon": "./assets/logo.png"
   },
-  "icon": "./assets/logo.png",
-  "logo": "./assets/logo.png",
-  "composerIcon": "./assets/logo.png"
+  "icon": "./assets/logo.png"
 }

@@ -141,7 +141,7 @@
       "name": "baron",
       "displayName": "Baron",
       "description": "Analisa investimentos, planejamento patrimonial e carteiras com dados atualizados, perfil de risco, tributação e cenários.",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "category": "productivity",
       "keywords": [
         "investimentos",
@@ -158,7 +158,7 @@
       "name": "obruxo-sports-intelligence",
       "displayName": "OBruxo Sports Intelligence",
       "description": "Analisa futebol e basquete com fontes atuais, estatísticas, probabilidades, odds e gestão de risco em apostas esportivas.",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "category": "productivity",
       "keywords": [
         "futebol",

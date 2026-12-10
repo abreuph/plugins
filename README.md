@@ -15,8 +15,8 @@ compatíveis com diferentes plataformas.
 | [GetOverHere](plugins/get-over-here) | Operações Git seguras com Scorpion, backups, rebase e resolução de conflitos. | `0.1.0` |
 | [Alquimia](plugins/alquimia) | Infraestrutura, deploy e operação segura de servidores com Edward. | `0.1.0` |
 | [Ditto](plugins/ditto) | Clonagem, reconciliação e validação segura de dados entre ambientes. | `0.1.0` |
-| [Baron](plugins/baron) | Análise de investimentos e planejamento patrimonial. | `0.1.0` |
-| [OBruxo Sports Intelligence](plugins/obruxo-sports-intelligence) | Análise de futebol, basquete e mercados esportivos. | `0.1.0` |
+| [Baron](plugins/baron) | Análise de investimentos e planejamento patrimonial. | `0.1.1` |
+| [OBruxo Sports Intelligence](plugins/obruxo-sports-intelligence) | Análise de futebol, basquete e mercados esportivos. | `0.1.1` |
 
 ## Estrutura
 
