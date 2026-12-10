@@ -12,4 +12,4 @@ Exemplo:
 Use $baron para revisar minha carteira, identificar concentração e simular uma alocação coerente com meu objetivo de aposentadoria.
 ```
 
-A imagem em [assets/logo.png](assets/logo.png) é o emblema fornecido para o Baron.
+A imagem em [assets/logo.png](assets/logo.png) é uma versão compacta do emblema para o catálogo. O arquivo recebido permanece em [assets/logo-original.png](assets/logo-original.png).

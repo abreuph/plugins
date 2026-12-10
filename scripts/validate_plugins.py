@@ -13,6 +13,7 @@ ROOT = Path(__file__).resolve().parent.parent
 NAME_PATTERN = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
 SEMVER_PATTERN = re.compile(r"^\d+\.\d+\.\d+$")
 FORBIDDEN_NAMES = {".env", "node_modules", "__pycache__"}
+CATALOG_ICON_MAX_BYTES = 1_000_000
 
 
 def load_json(path: Path, errors: list[str]) -> dict:
@@ -67,6 +68,16 @@ def main() -> int:
                 errors.append(f"Nome divergente em plugins/{name}/{relative}")
             if not SEMVER_PATTERN.fullmatch(manifest.get("version", "")):
                 errors.append(f"Versão inválida em plugins/{name}/{relative}")
+            icon = manifest.get("icon")
+            if isinstance(icon, str):
+                icon_path = (plugin_dir / icon).resolve()
+                if not icon_path.is_relative_to(plugin_dir.resolve()) or not icon_path.is_file():
+                    errors.append(f"Ícone ausente ou fora do plugin em plugins/{name}/{relative}")
+                elif icon_path.stat().st_size >= CATALOG_ICON_MAX_BYTES:
+                    errors.append(
+                        f"Ícone acima de 1 MB em plugins/{name}/{relative}: "
+                        f"{icon_path.relative_to(plugin_dir)}"
+                    )
 
         skill_files = list((plugin_dir / "skills").glob("*/SKILL.md"))
         if not skill_files:

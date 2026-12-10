@@ -12,4 +12,4 @@ Exemplo:
 Use $obruxo-sports-intelligence para analisar os jogos de basquete de hoje, conferindo lesões e odds antes de avaliar mercados.
 ```
 
-A imagem em [assets/logo.png](assets/logo.png) é o emblema fornecido para o OBruxo.
+A imagem em [assets/logo.png](assets/logo.png) é uma versão compacta do emblema para o catálogo. O arquivo recebido permanece em [assets/logo-original.png](assets/logo-original.png).
