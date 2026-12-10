@@ -1,12 +1,12 @@
 {
   "name": "abreuph",
-  "description": "Marketplace pessoal de plugins e skills para desenvolvimento, análise e manutenção de software.",
+  "description": "Marketplace pessoal de plugins e skills para desenvolvimento, análise e tarefas especializadas.",
   "owner": {
     "name": "Pedro Henrique Abreu da Silva",
     "url": "https://github.com/abreuph"
   },
   "metadata": {
-    "description": "Marketplace pessoal de plugins e skills para desenvolvimento, análise e manutenção de software.",
+    "description": "Marketplace pessoal de plugins e skills para desenvolvimento, análise e tarefas especializadas.",
     "version": "1.0.0",
     "pluginRoot": "plugins"
   },
@@ -135,6 +135,41 @@
       "dir": "ditto",
       "source": "./plugins/ditto",
       "homepage": "https://github.com/abreuph/plugins/tree/main/plugins/ditto",
+      "repository": "https://github.com/abreuph/plugins"
+    },
+    {
+      "name": "baron",
+      "displayName": "Baron",
+      "description": "Analisa investimentos, planejamento patrimonial e carteiras com dados atualizados, perfil de risco, tributação e cenários.",
+      "version": "0.1.0",
+      "category": "productivity",
+      "keywords": [
+        "investimentos",
+        "carteira",
+        "planejamento-financeiro",
+        "patrimonio"
+      ],
+      "dir": "baron",
+      "source": "./plugins/baron",
+      "homepage": "https://github.com/abreuph/plugins/tree/main/plugins/baron",
+      "repository": "https://github.com/abreuph/plugins"
+    },
+    {
+      "name": "obruxo-sports-intelligence",
+      "displayName": "OBruxo Sports Intelligence",
+      "description": "Analisa futebol e basquete com fontes atuais, estatísticas, probabilidades, odds e gestão de risco em apostas esportivas.",
+      "version": "0.1.0",
+      "category": "productivity",
+      "keywords": [
+        "futebol",
+        "basquete",
+        "estatisticas",
+        "odds",
+        "apostas-esportivas"
+      ],
+      "dir": "obruxo-sports-intelligence",
+      "source": "./plugins/obruxo-sports-intelligence",
+      "homepage": "https://github.com/abreuph/plugins/tree/main/plugins/obruxo-sports-intelligence",
       "repository": "https://github.com/abreuph/plugins"
     }
   ]

@@ -1,13 +1,13 @@
 {
   "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
   "name": "abreuph",
-  "description": "Marketplace pessoal de plugins e skills para desenvolvimento, análise e manutenção de software.",
+  "description": "Marketplace pessoal de plugins e skills para desenvolvimento, análise e tarefas especializadas.",
   "owner": {
     "name": "Pedro Henrique Abreu da Silva",
     "url": "https://github.com/abreuph"
   },
   "metadata": {
-    "description": "Marketplace pessoal de plugins e skills para desenvolvimento, análise e manutenção de software.",
+    "description": "Marketplace pessoal de plugins e skills para desenvolvimento, análise e tarefas especializadas.",
     "version": "1.0.0",
     "pluginRoot": "plugins"
   },
@@ -143,6 +143,43 @@
         "data-reconciliation",
         "fixtures",
         "masking"
+      ]
+    },
+    {
+      "name": "baron",
+      "source": "./plugins/baron",
+      "description": "Analisa investimentos, planejamento patrimonial e carteiras com dados atualizados, perfil de risco, tributação e cenários.",
+      "version": "0.1.0",
+      "author": {
+        "name": "Pedro Henrique Abreu da Silva",
+        "url": "https://github.com/abreuph"
+      },
+      "category": "productivity",
+      "homepage": "https://github.com/abreuph/plugins/tree/main/plugins/baron",
+      "keywords": [
+        "investimentos",
+        "carteira",
+        "planejamento-financeiro",
+        "patrimonio"
+      ]
+    },
+    {
+      "name": "obruxo-sports-intelligence",
+      "source": "./plugins/obruxo-sports-intelligence",
+      "description": "Analisa futebol e basquete com fontes atuais, estatísticas, probabilidades, odds e gestão de risco em apostas esportivas.",
+      "version": "0.1.0",
+      "author": {
+        "name": "Pedro Henrique Abreu da Silva",
+        "url": "https://github.com/abreuph"
+      },
+      "category": "productivity",
+      "homepage": "https://github.com/abreuph/plugins/tree/main/plugins/obruxo-sports-intelligence",
+      "keywords": [
+        "futebol",
+        "basquete",
+        "estatisticas",
+        "odds",
+        "apostas-esportivas"
       ]
     }
   ]

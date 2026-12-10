@@ -1,0 +1,34 @@
+{
+  "name": "obruxo-sports-intelligence",
+  "description": "Analisa futebol e basquete com fontes atuais, estatísticas, probabilidades, odds e gestão de risco em apostas esportivas.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Pedro Henrique Abreu da Silva",
+    "url": "https://github.com/abreuph"
+  },
+  "homepage": "https://github.com/abreuph/plugins/tree/main/plugins/obruxo-sports-intelligence",
+  "repository": "https://github.com/abreuph/plugins",
+  "keywords": [
+    "futebol",
+    "basquete",
+    "estatisticas",
+    "odds",
+    "apostas-esportivas"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "OBruxo Sports Intelligence",
+    "shortDescription": "Análise de futebol, basquete e mercados esportivos",
+    "longDescription": "Analisa futebol e basquete com fontes atuais, estatísticas, probabilidades, odds e gestão de risco em apostas esportivas.",
+    "developerName": "Pedro Henrique Abreu da Silva",
+    "category": "Other",
+    "capabilities": [
+      "Interactive"
+    ],
+    "websiteURL": "https://github.com/abreuph/plugins",
+    "defaultPrompt": "Use $obruxo-sports-intelligence para analisar partidas com dados atuais, probabilidades e riscos."
+  },
+  "icon": "./assets/logo.png",
+  "logo": "./assets/logo.png",
+  "composerIcon": "./assets/logo.png"
+}

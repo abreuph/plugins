@@ -1,0 +1,4 @@
+interface:
+  display_name: "OBruxo Sports Intelligence"
+  short_description: "Análise de futebol, basquete e mercados esportivos"
+  default_prompt: "Use $obruxo-sports-intelligence para analisar partidas com dados atuais, probabilidades e riscos."

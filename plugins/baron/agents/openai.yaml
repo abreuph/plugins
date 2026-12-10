@@ -1,0 +1,4 @@
+interface:
+  display_name: "Baron"
+  short_description: "Análise de investimentos e planejamento patrimonial"
+  default_prompt: "Use $baron para analisar meus investimentos e planejamento patrimonial com dados atuais e riscos explícitos."

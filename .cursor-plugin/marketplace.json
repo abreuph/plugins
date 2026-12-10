@@ -1,6 +1,6 @@
 {
   "name": "abreuph",
-  "description": "Marketplace pessoal de plugins e skills para desenvolvimento, análise e manutenção de software.",
+  "description": "Marketplace pessoal de plugins e skills para desenvolvimento, análise e tarefas especializadas.",
   "plugins": [
     {
       "name": "coderune",
@@ -36,6 +36,16 @@
       "name": "ditto",
       "source": "./plugins/ditto",
       "description": "Clona, reconcilia e valida dados entre ambientes autorizados, preservando relacionamentos, privacidade e paridade funcional."
+    },
+    {
+      "name": "baron",
+      "source": "./plugins/baron",
+      "description": "Analisa investimentos, planejamento patrimonial e carteiras com dados atualizados, perfil de risco, tributação e cenários."
+    },
+    {
+      "name": "obruxo-sports-intelligence",
+      "source": "./plugins/obruxo-sports-intelligence",
+      "description": "Analisa futebol e basquete com fontes atuais, estatísticas, probabilidades, odds e gestão de risco em apostas esportivas."
     }
   ]
 }

@@ -1,6 +1,6 @@
 # Pedro Henrique Plugins
 
-Marketplace pessoal de plugins e skills para desenvolvimento, análise e manutenção de software.
+Marketplace pessoal de plugins e skills para desenvolvimento, análise e tarefas especializadas.
 A estrutura segue o mesmo conceito do catálogo `river/plugins`, com um registro central e manifestos
 compatíveis com diferentes plataformas.
 
@@ -15,6 +15,8 @@ compatíveis com diferentes plataformas.
 | [GetOverHere](plugins/get-over-here) | Operações Git seguras com Scorpion, backups, rebase e resolução de conflitos. | `0.1.0` |
 | [Alquimia](plugins/alquimia) | Infraestrutura, deploy e operação segura de servidores com Edward. | `0.1.0` |
 | [Ditto](plugins/ditto) | Clonagem, reconciliação e validação segura de dados entre ambientes. | `0.1.0` |
+| [Baron](plugins/baron) | Análise de investimentos e planejamento patrimonial. | `0.1.0` |
+| [OBruxo Sports Intelligence](plugins/obruxo-sports-intelligence) | Análise de futebol, basquete e mercados esportivos. | `0.1.0` |
 
 ## Estrutura
 
@@ -72,6 +74,8 @@ codex plugin add sharingan@personal
 codex plugin add get-over-here@personal
 codex plugin add alquimia@personal
 codex plugin add ditto@personal
+codex plugin add baron@personal
+codex plugin add obruxo-sports-intelligence@personal
 ```
 
 Use uma nova conversa depois da instalação para carregar as skills instaladas.
