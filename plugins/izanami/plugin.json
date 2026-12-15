@@ -1,0 +1,17 @@
+{
+  "name": "izanami",
+  "description": "Executa um loop autônomo de QA sobre uma mudança já construída: explora, reproduz, corrige, valida e repete até uma rodada sem achados, usando a spec como critério.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Pedro Henrique Abreu da Silva",
+    "url": "https://github.com/abreuph"
+  },
+  "keywords": [
+    "qa",
+    "testing",
+    "bug-fixing",
+    "openspec",
+    "regression"
+  ],
+  "icon": "./assets/logo.png"
+}

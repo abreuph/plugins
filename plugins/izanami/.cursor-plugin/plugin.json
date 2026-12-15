@@ -1,0 +1,28 @@
+{
+  "name": "izanami",
+  "displayName": "Izanami",
+  "description": "Executa um loop autônomo de QA sobre uma mudança já construída: explora, reproduz, corrige, valida e repete até uma rodada sem achados, usando a spec como critério.",
+  "version": "0.1.0",
+  "repository": "https://github.com/abreuph/plugins",
+  "homepage": "https://github.com/abreuph/plugins/tree/main/plugins/izanami",
+  "keywords": [
+    "qa",
+    "testing",
+    "bug-fixing",
+    "openspec",
+    "regression"
+  ],
+  "skills": "./skills/",
+  "author": {
+    "name": "Pedro Henrique Abreu da Silva"
+  },
+  "category": "developer-tools",
+  "tags": [
+    "qa",
+    "testing",
+    "bug-fixing",
+    "openspec",
+    "regression"
+  ],
+  "icon": "./assets/logo.png"
+}

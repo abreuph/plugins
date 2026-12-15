@@ -46,6 +46,11 @@
       "name": "obruxo-sports-intelligence",
       "source": "./plugins/obruxo-sports-intelligence",
       "description": "Analisa futebol e basquete com fontes atuais, estatísticas, probabilidades, odds e gestão de risco em apostas esportivas."
+    },
+    {
+      "name": "izanami",
+      "source": "./plugins/izanami",
+      "description": "Executa um loop autônomo de QA sobre uma mudança já construída: explora, reproduz, corrige, valida e repete até uma rodada sem achados, usando a spec como critério."
     }
   ]
 }

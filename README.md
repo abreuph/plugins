@@ -17,6 +17,7 @@ compatíveis com diferentes plataformas.
 | [Ditto](plugins/ditto) | Clonagem, reconciliação e validação segura de dados entre ambientes. | `0.1.0` |
 | [Baron](plugins/baron) | Análise de investimentos e planejamento patrimonial. | `0.1.2` |
 | [OBruxo Sports Intelligence](plugins/obruxo-sports-intelligence) | Análise de futebol, basquete e mercados esportivos. | `0.1.2` |
+| [Izanami](plugins/izanami) | Loop autônomo de QA com Itachi: explora, reproduz, corrige e valida. | `0.1.0` |
 
 ## Estrutura
 
@@ -76,6 +77,7 @@ codex plugin add alquimia@personal
 codex plugin add ditto@personal
 codex plugin add baron@personal
 codex plugin add obruxo-sports-intelligence@personal
+codex plugin add izanami@personal
 ```
 
 Use uma nova conversa depois da instalação para carregar as skills instaladas.

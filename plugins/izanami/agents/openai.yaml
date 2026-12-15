@@ -1,0 +1,4 @@
+interface:
+  display_name: "Izanami"
+  short_description: "Loop autônomo de QA com Itachi"
+  default_prompt: "Use $izanami para rodar o loop de QA sobre esta mudança: explorar, reproduzir, corrigir, validar e repetir até uma rodada sem achados."
